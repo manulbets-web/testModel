@@ -1,0 +1,647 @@
+{
+ "atp|2025-01-01": {
+  "players": 6281,
+  "distinct_pairs": 44511,
+  "matches": 47025,
+  "components": 1,
+  "giant_share": 1.0,
+  "median_degree": 6.0,
+  "share_degree_1": 0.21604839993631586,
+  "bridge_edges": 1403,
+  "communities": 9,
+  "modularity": 0.4639013363156736,
+  "share_matches_within_community": 0.6320680489101542,
+  "largest": [
+   {
+    "size": 1665,
+    "mean_tier": 0.22138746803069054,
+    "typical_events": "Kursumlijska Banja, Antalya, Bucharest"
+   },
+   {
+    "size": 1017,
+    "mean_tier": 0.6489717838354854,
+    "typical_events": "Tianjin, Nakhon Si Thammarat, Bali"
+   },
+   {
+    "size": 876,
+    "mean_tier": 0.19062027231467474,
+    "typical_events": "Monastir, Sharm ElSheikh, Ust-Kamenogorsk"
+   },
+   {
+    "size": 771,
+    "mean_tier": 2.097917269308649,
+    "typical_events": "Wimbledon - London, U.S. Open - New York, Australian Open - Melbourne"
+   },
+   {
+    "size": 742,
+    "mean_tier": 1.0814981792959943,
+    "typical_events": "Monastir, Santa Margherita di Pula, Antalya"
+   },
+   {
+    "size": 645,
+    "mean_tier": 0.6863292148266241,
+    "typical_events": "Cordoba, Santiago, Bragado"
+   },
+   {
+    "size": 557,
+    "mean_tier": 0.5761772853185596,
+    "typical_events": "Madrid, Sabadell, Roda de Bara"
+   },
+   {
+    "size": 5,
+    "mean_tier": 1.0,
+    "typical_events": "Laval, Santo Domingo, Edmonton"
+   }
+  ]
+ },
+ "atp|2025-07-01": {
+  "players": 6166,
+  "distinct_pairs": 45728,
+  "matches": 48739,
+  "components": 19,
+  "giant_share": 0.9941615309763218,
+  "median_degree": 5.0,
+  "share_degree_1": 0.23197389885807504,
+  "bridge_edges": 1466,
+  "communities": 13,
+  "modularity": 0.4658227277868363,
+  "share_matches_within_community": 0.6735263341471922,
+  "largest": [
+   {
+    "size": 1778,
+    "mean_tier": 0.37275649611572464,
+    "typical_events": "Antalya, Kursumlijska Banja, Madrid"
+   },
+   {
+    "size": 1549,
+    "mean_tier": 0.38003332407664536,
+    "typical_events": "Monastir, Sharm ElSheikh, Heraklion"
+   },
+   {
+    "size": 1171,
+    "mean_tier": 0.6482142857142857,
+    "typical_events": "Huamantla, Santo Domingo, Santiago"
+   },
+   {
+    "size": 1122,
+    "mean_tier": 0.630258739877543,
+    "typical_events": "Luan, Bali, Nakhon Si Thammarat"
+   },
+   {
+    "size": 462,
+    "mean_tier": 2.4482285429141717,
+    "typical_events": "Wimbledon - London, French Open - Paris, U.S. Open - New York"
+   },
+   {
+    "size": 13,
+    "mean_tier": 0.0,
+    "typical_events": "Tehran, Sharm ElSheikh"
+   },
+   {
+    "size": 8,
+    "mean_tier": 0.2857142857142857,
+    "typical_events": "Antalya, Kayseri, Santo Domingo"
+   },
+   {
+    "size": 8,
+    "mean_tier": 0.0,
+    "typical_events": "Poprad, Boca Raton, Singapore"
+   }
+  ]
+ },
+ "atp|2026-01-01": {
+  "players": 5893,
+  "distinct_pairs": 42534,
+  "matches": 45643,
+  "components": 60,
+  "giant_share": 0.9798065501442389,
+  "median_degree": 5.0,
+  "share_degree_1": 0.2370973328714929,
+  "bridge_edges": 1471,
+  "communities": 37,
+  "modularity": 0.4622966928231806,
+  "share_matches_within_community": 0.6827772057051464,
+  "largest": [
+   {
+    "size": 2160,
+    "mean_tier": 0.3855704115297795,
+    "typical_events": "Monastir, Sharm ElSheikh, Antalya"
+   },
+   {
+    "size": 967,
+    "mean_tier": 0.5410140148392415,
+    "typical_events": "Luan, Maanshan, Nakhon Pathom"
+   },
+   {
+    "size": 701,
+    "mean_tier": 0.7201203783319002,
+    "typical_events": "Huamantla, San Diego, Santo Domingo"
+   },
+   {
+    "size": 696,
+    "mean_tier": 0.5156081808396125,
+    "typical_events": "Valencia, Madrid, Villena"
+   },
+   {
+    "size": 555,
+    "mean_tier": 0.9835203366058906,
+    "typical_events": "Santiago, Punta del Este, Buenos Aires Challenger"
+   },
+   {
+    "size": 456,
+    "mean_tier": 2.4266825333862223,
+    "typical_events": "French Open - Paris, Australian Open - Melbourne, Wimbledon - London"
+   },
+   {
+    "size": 107,
+    "mean_tier": 0.20430107526881722,
+    "typical_events": "Monastir, Sharm ElSheikh, Heraklion"
+   },
+   {
+    "size": 34,
+    "mean_tier": 0.3939393939393939,
+    "typical_events": "Monastir, Marrakech, Antalya"
+   }
+  ]
+ },
+ "atp|2026-04-01": {
+  "players": 5676,
+  "distinct_pairs": 41186,
+  "matches": 44138,
+  "components": 53,
+  "giant_share": 0.9815010570824524,
+  "median_degree": 5.0,
+  "share_degree_1": 0.23604379824089033,
+  "bridge_edges": 1423,
+  "communities": 17,
+  "modularity": 0.46659203715630293,
+  "share_matches_within_community": 0.6311115138882596,
+  "largest": [
+   {
+    "size": 1410,
+    "mean_tier": 0.4683225341972642,
+    "typical_events": "Monastir, Sharm ElSheikh, Heraklion"
+   },
+   {
+    "size": 1010,
+    "mean_tier": 0.4458077709611452,
+    "typical_events": "Antalya, Kursumlijska Banja, Santa Margherita di Pula"
+   },
+   {
+    "size": 997,
+    "mean_tier": 0.5098326359832636,
+    "typical_events": "Maanshan, Luan, Nakhon Pathom"
+   },
+   {
+    "size": 591,
+    "mean_tier": 0.6207309766327141,
+    "typical_events": "Madrid, Monastir, Las Palmas de Gran Canaria"
+   },
+   {
+    "size": 580,
+    "mean_tier": 1.0111675126903554,
+    "typical_events": "Santiago, Punta del Este, Coquimbo"
+   },
+   {
+    "size": 545,
+    "mean_tier": 0.8473019517795637,
+    "typical_events": "Winston-Salem, San Diego, Orlando"
+   },
+   {
+    "size": 391,
+    "mean_tier": 2.495211658570437,
+    "typical_events": "French Open - Paris, U.S. Open - New York, Wimbledon - London"
+   },
+   {
+    "size": 13,
+    "mean_tier": 0.3333333333333333,
+    "typical_events": "Wels, Szabolcsveresmart, Kursumlijska Banja"
+   }
+  ]
+ },
+ "atp|2026-07-01": {
+  "players": 5873,
+  "distinct_pairs": 41116,
+  "matches": 43831,
+  "components": 31,
+  "giant_share": 0.9892729439809297,
+  "median_degree": 5.0,
+  "share_degree_1": 0.23029259896729776,
+  "bridge_edges": 1437,
+  "communities": 11,
+  "modularity": 0.45647878080965926,
+  "share_matches_within_community": 0.6065570030343821,
+  "largest": [
+   {
+    "size": 1088,
+    "mean_tier": 0.35518756336600205,
+    "typical_events": "Kursumlijska Banja, Antalya, Monastir"
+   },
+   {
+    "size": 1005,
+    "mean_tier": 0.5705980066445183,
+    "typical_events": "Maanshan, Nakhon Pathom, Wuning"
+   },
+   {
+    "size": 984,
+    "mean_tier": 0.8404480135249366,
+    "typical_events": "Santiago, Orlando, Cuiaba"
+   },
+   {
+    "size": 972,
+    "mean_tier": 0.47573696145124716,
+    "typical_events": "Monastir, Madrid, Las Palmas de Gran Canaria"
+   },
+   {
+    "size": 904,
+    "mean_tier": 0.2682619647355164,
+    "typical_events": "Monastir, Sharm ElSheikh, Kayseri"
+   },
+   {
+    "size": 547,
+    "mean_tier": 1.2741866438356164,
+    "typical_events": "Monastir, Heraklion, Santa Margherita di Pula"
+   },
+   {
+    "size": 293,
+    "mean_tier": 2.6615352610775953,
+    "typical_events": "U.S. Open - New York, Australian Open - Melbourne, Wimbledon - London"
+   },
+   {
+    "size": 5,
+    "mean_tier": 0.0,
+    "typical_events": "Kursumlijska Banja, Kutaisi"
+   }
+  ]
+ },
+ "atp|2026-10-01": {
+  "players": 6313,
+  "distinct_pairs": 44689,
+  "matches": 47307,
+  "components": 16,
+  "giant_share": 0.9950894978615555,
+  "median_degree": 6.0,
+  "share_degree_1": 0.22142629735752944,
+  "bridge_edges": 1465,
+  "communities": 8,
+  "modularity": 0.4708544061351799,
+  "share_matches_within_community": 0.6086414272729195,
+  "largest": [
+   {
+    "size": 1144,
+    "mean_tier": 0.427797833935018,
+    "typical_events": "Monastir, Heraklion, Sintra"
+   },
+   {
+    "size": 1091,
+    "mean_tier": 0.5559449986519277,
+    "typical_events": "Kursumlijska Banja, Antalya, Santa Margherita di Pula"
+   },
+   {
+    "size": 946,
+    "mean_tier": 0.287053732419762,
+    "typical_events": "Sharm ElSheikh, Hurghada, Kayseri"
+   },
+   {
+    "size": 794,
+    "mean_tier": 0.525909317389138,
+    "typical_events": "Maanshan, Wuning, Brisbane"
+   },
+   {
+    "size": 664,
+    "mean_tier": 0.8445887445887446,
+    "typical_events": "Winston-Salem, Orlando, Champaign"
+   },
+   {
+    "size": 663,
+    "mean_tier": 0.5735687533440342,
+    "typical_events": "Madrid, Xativa, Gandia"
+   },
+   {
+    "size": 566,
+    "mean_tier": 0.8228454172366622,
+    "typical_events": "Santiago, Asuncion, Sao Paulo"
+   },
+   {
+    "size": 414,
+    "mean_tier": 2.4668737060041406,
+    "typical_events": "Wimbledon - London, Australian Open - Melbourne, U.S. Open - New York"
+   }
+  ]
+ },
+ "wta|2025-01-01": {
+  "players": 4475,
+  "distinct_pairs": 30998,
+  "matches": 32687,
+  "components": 2,
+  "giant_share": 0.9995530726256984,
+  "median_degree": 6.0,
+  "share_degree_1": 0.20187793427230047,
+  "bridge_edges": 938,
+  "communities": 6,
+  "modularity": 0.469076400614827,
+  "share_matches_within_community": 0.6416006363386055,
+  "largest": [
+   {
+    "size": 1110,
+    "mean_tier": 0.23180903077365544,
+    "typical_events": "Monastir, Sharm ElSheikh, Madrid"
+   },
+   {
+    "size": 1102,
+    "mean_tier": 0.20238379022646008,
+    "typical_events": "Kursumlijska Banja, Antalya, Heraklion"
+   },
+   {
+    "size": 828,
+    "mean_tier": 0.821082919173424,
+    "typical_events": "Tianjin, Nakhon Si Thammarat, Yeongwol"
+   },
+   {
+    "size": 676,
+    "mean_tier": 0.7685185185185185,
+    "typical_events": "Santo Domingo, Boca Raton, Sao Paulo"
+   },
+   {
+    "size": 506,
+    "mean_tier": 1.296418732782369,
+    "typical_events": "Santa Margherita di Pula, Trnava, Kursumlijska Banja"
+   },
+   {
+    "size": 251,
+    "mean_tier": 2.744573297650907,
+    "typical_events": "Wimbledon - London, U.S. Open - New York, Australian Open - Melbourne"
+   }
+  ]
+ },
+ "wta|2025-07-01": {
+  "players": 4339,
+  "distinct_pairs": 32796,
+  "matches": 34923,
+  "components": 7,
+  "giant_share": 0.9972343858031805,
+  "median_degree": 6.0,
+  "share_degree_1": 0.20152530621677836,
+  "bridge_edges": 910,
+  "communities": 9,
+  "modularity": 0.4471156389245019,
+  "share_matches_within_community": 0.6418978896429287,
+  "largest": [
+   {
+    "size": 1175,
+    "mean_tier": 0.27068832173240526,
+    "typical_events": "Monastir, Sharm ElSheikh, Manacor"
+   },
+   {
+    "size": 991,
+    "mean_tier": 0.4269366197183099,
+    "typical_events": "Antalya, Kursumlijska Banja, Heraklion"
+   },
+   {
+    "size": 922,
+    "mean_tier": 0.7200086617583369,
+    "typical_events": "Maanshan, Nakhon Si Thammarat, Sharm ElSheikh"
+   },
+   {
+    "size": 546,
+    "mean_tier": 0.981520591341077,
+    "typical_events": "Santo Domingo, Boca Raton, San Diego"
+   },
+   {
+    "size": 408,
+    "mean_tier": 2.431281094527363,
+    "typical_events": "Wimbledon - London, Australian Open - Melbourne, French Open - Paris"
+   },
+   {
+    "size": 271,
+    "mean_tier": 0.6121270452358036,
+    "typical_events": "Buenos Aires, Sao Paulo, Trelew"
+   },
+   {
+    "size": 8,
+    "mean_tier": 0.0,
+    "typical_events": "Nules, Melilla, Monastir"
+   },
+   {
+    "size": 3,
+    "mean_tier": 0.5,
+    "typical_events": "Istanbul, Antalya"
+   }
+  ]
+ },
+ "wta|2026-01-01": {
+  "players": 4265,
+  "distinct_pairs": 32608,
+  "matches": 34769,
+  "components": 21,
+  "giant_share": 0.9906213364595545,
+  "median_degree": 6.0,
+  "share_degree_1": 0.20662721893491123,
+  "bridge_edges": 920,
+  "communities": 10,
+  "modularity": 0.44928088655645965,
+  "share_matches_within_community": 0.6262475193419426,
+  "largest": [
+   {
+    "size": 1058,
+    "mean_tier": 0.18716577540106952,
+    "typical_events": "Monastir, Sharm ElSheikh, Antalya"
+   },
+   {
+    "size": 763,
+    "mean_tier": 0.6180184555609519,
+    "typical_events": "Maanshan, Luan, Nakhon Pathom"
+   },
+   {
+    "size": 761,
+    "mean_tier": 0.8285443637511841,
+    "typical_events": "Santo Domingo, Boca Raton, Buenos Aires"
+   },
+   {
+    "size": 700,
+    "mean_tier": 1.0254036598493004,
+    "typical_events": "Santa Margherita di Pula, Antalya, Kursumlijska Banja"
+   },
+   {
+    "size": 631,
+    "mean_tier": 0.3333333333333333,
+    "typical_events": "Monastir, Manacor, Heraklion"
+   },
+   {
+    "size": 294,
+    "mean_tier": 2.667808952666524,
+    "typical_events": "French Open - Paris, Wimbledon - London, Australian Open - Melbourne"
+   },
+   {
+    "size": 9,
+    "mean_tier": 0.125,
+    "typical_events": "Heraklion, Lima, Kayseri"
+   },
+   {
+    "size": 3,
+    "mean_tier": 0.0,
+    "typical_events": "Oslo"
+   }
+  ]
+ },
+ "wta|2026-04-01": {
+  "players": 4197,
+  "distinct_pairs": 31732,
+  "matches": 33967,
+  "components": 25,
+  "giant_share": 0.9885632594710507,
+  "median_degree": 6.0,
+  "share_degree_1": 0.21065316943841889,
+  "bridge_edges": 922,
+  "communities": 16,
+  "modularity": 0.45198104545481504,
+  "share_matches_within_community": 0.6387081579179792,
+  "largest": [
+   {
+    "size": 1284,
+    "mean_tier": 0.2904463744698041,
+    "typical_events": "Monastir, Sharm ElSheikh, Kayseri"
+   },
+   {
+    "size": 835,
+    "mean_tier": 0.8368738526094939,
+    "typical_events": "Santiago, Huamantla, Orlando"
+   },
+   {
+    "size": 804,
+    "mean_tier": 0.6256256256256256,
+    "typical_events": "Maanshan, Luan, Nakhon Pathom"
+   },
+   {
+    "size": 497,
+    "mean_tier": 1.491599253266957,
+    "typical_events": "Santa Margherita di Pula, Trnava, Heraklion"
+   },
+   {
+    "size": 459,
+    "mean_tier": 0.3396584440227704,
+    "typical_events": "Antalya, Heraklion, Bucharest"
+   },
+   {
+    "size": 198,
+    "mean_tier": 2.8701602136181577,
+    "typical_events": "Wimbledon - London, U.S. Open - New York, French Open - Paris"
+   },
+   {
+    "size": 33,
+    "mean_tier": 0.23529411764705882,
+    "typical_events": "Casablanca, Santa Margherita di Pula, Monastir"
+   },
+   {
+    "size": 8,
+    "mean_tier": 0.14285714285714285,
+    "typical_events": "Kursumlijska Banja, Oslo, Sharm ElSheikh"
+   }
+  ]
+ },
+ "wta|2026-07-01": {
+  "players": 4342,
+  "distinct_pairs": 31228,
+  "matches": 33326,
+  "components": 20,
+  "giant_share": 0.9912482726853984,
+  "median_degree": 6.0,
+  "share_degree_1": 0.2137546468401487,
+  "bridge_edges": 976,
+  "communities": 8,
+  "modularity": 0.4549573096604065,
+  "share_matches_within_community": 0.5965912500750165,
+  "largest": [
+   {
+    "size": 843,
+    "mean_tier": 0.22094691535150646,
+    "typical_events": "Sharm ElSheikh, Monastir, Kayseri"
+   },
+   {
+    "size": 764,
+    "mean_tier": 0.6810589347620548,
+    "typical_events": "Santiago, Huamantla, Orlando"
+   },
+   {
+    "size": 708,
+    "mean_tier": 0.4328875681030213,
+    "typical_events": "Antalya, Kursumlijska Banja, Heraklion"
+   },
+   {
+    "size": 642,
+    "mean_tier": 0.5334773218142549,
+    "typical_events": "Monastir, Madrid, Nottingham"
+   },
+   {
+    "size": 640,
+    "mean_tier": 0.7202591283863369,
+    "typical_events": "Luan, Nakhon Pathom, Maanshan"
+   },
+   {
+    "size": 345,
+    "mean_tier": 1.7363485934914507,
+    "typical_events": "Santa Margherita di Pula, Trnava, Heraklion"
+   },
+   {
+    "size": 196,
+    "mean_tier": 2.8583525789068513,
+    "typical_events": "U.S. Open - New York, Australian Open - Melbourne, Cincinnati Open - Cincinnati"
+   },
+   {
+    "size": 166,
+    "mean_tier": 0.29767441860465116,
+    "typical_events": "Gurugram, New Delhi, Ahmedabad"
+   }
+  ]
+ },
+ "wta|2026-10-01": {
+  "players": 4468,
+  "distinct_pairs": 31919,
+  "matches": 33943,
+  "components": 11,
+  "giant_share": 0.9955237242614146,
+  "median_degree": 6.0,
+  "share_degree_1": 0.21470323741007194,
+  "bridge_edges": 1017,
+  "communities": 7,
+  "modularity": 0.471058644117948,
+  "share_matches_within_community": 0.6488819491500457,
+  "largest": [
+   {
+    "size": 1211,
+    "mean_tier": 0.2206312098188194,
+    "typical_events": "Monastir, Kursumlijska Banja, Antalya"
+   },
+   {
+    "size": 788,
+    "mean_tier": 0.6048901488306165,
+    "typical_events": "Orlando, Lima, Huamantla"
+   },
+   {
+    "size": 735,
+    "mean_tier": 0.7,
+    "typical_events": "Brisbane, Maanshan, Tianjin"
+   },
+   {
+    "size": 696,
+    "mean_tier": 0.254962505513895,
+    "typical_events": "Sharm ElSheikh, Hurghada, Astana"
+   },
+   {
+    "size": 675,
+    "mean_tier": 1.0337587484561548,
+    "typical_events": "Monastir, Santa Margherita di Pula, Heraklion"
+   },
+   {
+    "size": 340,
+    "mean_tier": 2.5838359469240046,
+    "typical_events": "Wimbledon - London, U.S. Open - New York, Australian Open - Melbourne"
+   },
+   {
+    "size": 3,
+    "mean_tier": 0.0,
+    "typical_events": "Kayseri"
+   }
+  ]
+ }
+}

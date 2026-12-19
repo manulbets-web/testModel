@@ -1,0 +1,197 @@
+{
+ "cfg": {
+  "tau_s": 0.0,
+  "newton": 1,
+  "tau_p": 1.2,
+  "tau_p_low": 2.5,
+  "half_life": 480,
+  "sigma_m": 0.15,
+  "q_m": 0.015
+ },
+ "atp": {
+  "as_of": "2026-12-17",
+  "players": 14362,
+  "entry_groups": [
+   {
+    "group": "ITF15, first match in main draw",
+    "mean_skill": -0.2759005831639002,
+    "players": 999
+   },
+   {
+    "group": "ITF15, first match in qualifying",
+    "mean_skill": -2.253742869678382,
+    "players": 7884
+   },
+   {
+    "group": "ITF25-50, first match in main draw",
+    "mean_skill": -0.4476299178305148,
+    "players": 311
+   },
+   {
+    "group": "ITF25-50, first match in qualifying",
+    "mean_skill": -2.3950076704987118,
+    "players": 4076
+   },
+   {
+    "group": "Challenger/W60+, first match in main draw",
+    "mean_skill": 1.117884364440234,
+    "players": 74
+   },
+   {
+    "group": "Challenger/W60+, first match in qualifying",
+    "mean_skill": -0.6960190444057064,
+    "players": 517
+   },
+   {
+    "group": "Tour, first match in main draw",
+    "mean_skill": 2.476050129184825,
+    "players": 157
+   },
+   {
+    "group": "Tour, first match in qualifying",
+    "mean_skill": 1.9327586346921601,
+    "players": 203
+   },
+   {
+    "group": "Juniors/other, first match in main draw",
+    "mean_skill": 0.5416069583649187,
+    "players": 141
+   }
+  ],
+  "top10_active": [
+   {
+    "player": "Carlos Alcaraz",
+    "skill": 5.676157674117356
+   },
+   {
+    "player": "Alexander Zverev",
+    "skill": 5.024935910046588
+   },
+   {
+    "player": "Novak Djokovic",
+    "skill": 4.75701771154465
+   },
+   {
+    "player": "Taylor Harry Fritz",
+    "skill": 4.554875973190031
+   },
+   {
+    "player": "Daniil Medvedev",
+    "skill": 4.535577526222408
+   },
+   {
+    "player": "Alex De Minaur",
+    "skill": 4.413959789042061
+   },
+   {
+    "player": "Ben Shelton",
+    "skill": 4.392362242491786
+   },
+   {
+    "player": "Arthur Fils",
+    "skill": 4.375777806641258
+   },
+   {
+    "player": "Tommy Paul",
+    "skill": 4.281713133351702
+   },
+   {
+    "player": "Felix Auger Aliassime",
+    "skill": 4.259074281495418
+   }
+  ]
+ },
+ "wta": {
+  "as_of": "2026-12-17",
+  "players": 9880,
+  "entry_groups": [
+   {
+    "group": "ITF15, first match in main draw",
+    "mean_skill": -0.4990146240102141,
+    "players": 1197
+   },
+   {
+    "group": "ITF15, first match in qualifying",
+    "mean_skill": -2.5690992885730024,
+    "players": 4729
+   },
+   {
+    "group": "ITF25-50, first match in main draw",
+    "mean_skill": -0.5935382685315067,
+    "players": 288
+   },
+   {
+    "group": "ITF25-50, first match in qualifying",
+    "mean_skill": -2.089614541273752,
+    "players": 2582
+   },
+   {
+    "group": "Challenger/W60+, first match in main draw",
+    "mean_skill": 0.8645778562102963,
+    "players": 76
+   },
+   {
+    "group": "Challenger/W60+, first match in qualifying",
+    "mean_skill": -0.9142076798052786,
+    "players": 572
+   },
+   {
+    "group": "Tour, first match in main draw",
+    "mean_skill": 3.1538914371873936,
+    "players": 129
+   },
+   {
+    "group": "Tour, first match in qualifying",
+    "mean_skill": 1.881703645623559,
+    "players": 214
+   },
+   {
+    "group": "Juniors/other, first match in main draw",
+    "mean_skill": 0.7653014628660878,
+    "players": 93
+   }
+  ],
+  "top10_active": [
+   {
+    "player": "Aryna Sabalenka",
+    "skill": 5.700379519056262
+   },
+   {
+    "player": "Iga Swiatek",
+    "skill": 5.640393617546259
+   },
+   {
+    "player": "Elena Rybakina",
+    "skill": 5.362111763020737
+   },
+   {
+    "player": "Cori Gauff",
+    "skill": 5.330170317872572
+   },
+   {
+    "player": "Jessica Pegula",
+    "skill": 5.149658465061585
+   },
+   {
+    "player": "Mirra Andreeva",
+    "skill": 5.117386402279513
+   },
+   {
+    "player": "Karolina Muchova",
+    "skill": 4.869908021983476
+   },
+   {
+    "player": "Elina Svitolina",
+    "skill": 4.771022688379025
+   },
+   {
+    "player": "Madison Keys",
+    "skill": 4.745153994716822
+   },
+   {
+    "player": "Linda Noskova",
+    "skill": 4.723465095076312
+   }
+  ]
+ }
+}

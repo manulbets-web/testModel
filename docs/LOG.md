@@ -399,3 +399,225 @@ Novig are mistakes.
    engine at the next thin listing while it is thin (the pattern here is that the first months of
    a market with no sharp reference are beatable by a results graph); (c) add the surface layer
    and an age/trajectory term before any live use.
+
+---
+
+# Part 2. Doubles (19 December 2026)
+
+Part 1 ended with a model that loses to every sharp line and an ITF singles edge that died as the
+market grew. Patrick's call: do not run a currently losing strategy; try another market.
+
+## 14. Choosing the next market
+
+**D-15. Selection rule taken from Part 1:** the model paid only where the market was recently
+listed, thin, and had no sharp line to copy. Kalshi's tennis series were screened on that rule
+from the market list already on disk (median contracts per market, October–December 2026):
+
+| Series | Listed since | Events Oct–Dec | Median contracts per market |
+|---|---|---:|---:|
+| ITF singles (men / women) | Apr 2026 | 5,941 / 6,361 | 48,817 / 56,537 |
+| Challenger singles (men) | Jan 2026 | 3,119 | 305,023 |
+| **ITF doubles (men / women)** | Jul 2026 | 2,080 / 1,980 | **3,641 / 3,688** |
+| Challenger doubles (men) | Aug 2026 | 967 | 5,431 |
+| Challenger set winner (men) | 24 Nov 2026 | 1,624 | 3,463 |
+| ITF set winner | 16 Dec 2026 | 100 | 0 |
+
+ITF doubles sits where ITF singles sat in April–May 2026 (5,300 contracts), and unlike singles
+its volume has stayed flat since listing. Options put to Patrick: ITF/Challenger doubles
+(recommended), the new set-winner markets, college basketball, a non-sports daily market. He
+chose doubles.
+
+## 15. Data
+
+**S-05. Kalshi doubles markets** (same tennisModel files as S-02): series KXITFDOUBLES,
+KXITFWDOUBLES, KXATPCHALLENGERDOUBLES, KXATPDOUBLES, KXWTADOUBLES. 11,078 two-market events,
+10,406 settled yes/no (672 settled at a fair value or void, excluded). ITF: 4,552 men's and 3,928
+women's events from 8 July 2026. Results come from Kalshi's own settlement. No outside doubles
+results were used; the only doubles history the model sees is what Kalshi listed.
+
+**S-06. Singles skills** from the Part 1 production model: `scripts/singles_theta.py` refits it
+day by day from 20 June 2026 and saves each doubles player's singles skill as of each day
+(913,682 player-days).
+
+**D-16. Who is who.** Kalshi names doubles players by surname at ITF level ("Geenen /
+Wassermann"), sometimes with a first name. Each name is matched to a Valuebetennis singles
+player on the same tour whose name ends with it; namesakes are separated by who played singles
+nearest in time. 94–95% of ITF player slots get a singles identity (86% Challenger, 48–71% tour);
+26% of ITF slots had more than one candidate. All four players identified: 80.5% of men's and
+84.3% of women's ITF matches. Partners with the same surname (sisters) are kept as two players.
+6,000 distinct players, 5,261 with a singles record. **L-08:** a wrong namesake gives a wrong
+prior; this adds noise, not foresight (the match uses names and dates, never results).
+
+**A-10. When is a trade pre-match?** Doubles has no start times. Kalshi's own
+`occurrence_datetime` is not one (on ITF singles it sits a median 5.7 hours after the true start,
+quartiles 4.8–5.9). Markets are listed a median 17.8 hours before they close; doubles matches
+last 1 to 1.5 hours. **Pre-match is defined as at least 2.5 hours before the market closed.**
+102,430 taker rows on 5,884 events meet it. This throws away the hour before the start, which is
+where most volume is (X-28 looks at it).
+
+## 16. Model (`graphbt/doubles.py`)
+
+**D-17. A pair graph.** Each player has a doubles skill δ; a pair's strength is the sum of its
+two players; a match is a hyperedge on four players, d = δ_a1 + δ_a2 − δ_b1 − δ_b2. Partners
+change weekly, so what is learned about a player in one pairing carries to the next. Hierarchy:
+δ_i ~ N(β·θ_i, τ²) where θ_i is the player's singles skill that day; players with no singles
+record are tied to a per-level group mean (τ_u), itself tied to zero (τ_g = 2). Results enter as
+Bernoulli-logit hyperedges with a 240-day half-life. The Hessian is the hypergraph Laplacian plus
+the prior; Var(d) = bᵀA⁻¹b with b = (+1, +1, −1, −1) is the effective resistance of the match and
+goes into the price as in Part 1.
+
+**D-18. Information set, exact to the UTC day.** A trade made on UTC day T is priced with: singles
+skills from singles matches dated before T, and doubles results from matches whose market closed
+before 00:00 UTC of T. A match closing on day D therefore has two prices, one for trades on D−1
+and one for trades on D (34% and 66% of rows); trades older than that are dropped (4,504 rows).
+
+## 17. Iterations and parameters
+
+Log loss on ITF doubles results, all matches (`logs/doubles_runs.jsonl`, 27 runs, tabulated in
+`reports/DOUBLES.md`). Parameters were chosen on July–September by integrated log loss;
+October–December was not used to choose anything.
+
+| | Iteration | Jul–Sep | Oct–Dec | Oct–Dec, priced matches (Kalshi: 0.5382) | Information share Oct–Dec |
+|---|---|---:|---:|---:|---:|
+| I-D0 | no pooling across pairings (τ = 100) | 5.27 | 6.39 | — | −0.03 |
+| I-D1 | doubles results only, no singles prior | 0.6613 | 0.6292 | 0.6147 | +0.10 ± 0.05 |
+| I-D2 | singles prior only (δ = 0.45·θ), no doubles results | 0.6027 | 0.5854 | 0.5680 | +0.34 ± 0.05 |
+| **I-D3** | **singles prior + doubles results on the pair graph (production)** | **0.5820** | **0.5544** | **0.5369** | **+0.46 ± 0.06** |
+| I-D4 | + Kalshi's own earlier prices as edges | 0.5847 | 0.5536 | 0.5370 | +0.47 ± 0.06 |
+
+Neither half works alone: 5½ months of doubles results are too sparse without a prior, and
+singles skill alone leaves 0.03 of log loss on the table. I-D4 changes nothing at ITF level, so
+production stays independent of the prices it bets against.
+
+**P-03. Chosen:** β = 0.45, τ = 0.6, τ_u = 2.0, τ_g = 2, half-life 240 days.
+**X-24** (July–September integrated log loss; October–December in brackets): β 0.25 / 0.35 / 0.45 /
+0.6 at τ 0.6: 0.5960 / 0.5854 / 0.5826 / 0.5904 (0.5715 / 0.5605 / 0.5564 / 0.5611). τ 0.3 / 0.45 /
+0.6 / 1.0 at β 0.45: 0.5901 / 0.5844 / 0.5826 / 0.5895. τ_u 0.5 / 1.0 / 2.0: 0.5861 / 0.5826 /
+0.5820. Half-life 60 / 240 / 1000: 0.5837 / 0.5826 / 0.5824 (too little history for it to
+matter). The information share against Kalshi was between +0.34 and +0.53 for every setting
+tried except the two ablations.
+
+**B-04.** The first probe fitted a one-parameter logistic slope by Newton from 1.0, which
+diverged on the wide singles-sum scale (slope 2×10¹², log loss 4.4). `metrics.slope` now starts
+at zero with clipped steps; the calibration slopes reported in Part 1 are unchanged (0.935,
+1.064, 1.013, 1.047, 1.006, 1.015).
+
+**B-05.** The first doubles engine factorised a dense matrix six times a day and had not finished
+after ten minutes; killed. Rewritten with sparse factorisations: 31 seconds per run.
+
+**B-06. A small lookahead, caught by the test and fixed.** `tests/test_doubles_no_lookahead.py`
+(hide everything from day T on; state-T prices must not change) failed by up to 0.0096 in the
+logit: a player with no singles record was assigned to the level group of the first slot he
+appeared in, scanning slot by slot, which could be a later match. Now the earliest match. After
+the fix the test agrees to 1e-14. The headline did not move (ITF information share 0.4882 →
+0.4881; maker return at 6c 21.67% → 21.67%). The 23 runs made before the fix are in the log
+without "after group-assignment fix" in their note; the four runs the tables use were repeated.
+
+## 18. Results against Kalshi's pre-match doubles trades (`scripts/bt_doubles.py`)
+
+Same reading of the tape as Part 1 (D-13, D-14, A-08). Fees: every doubles series is on Kalshi's
+plain schedule, taker 0.07·p·(1−p), makers nothing. 3,782 ITF matches have pre-match trades and
+a model price.
+
+**Information share** (0 = the price knows everything the model knows):
+
+| Segment | Matches | Share ± se | Model log loss | Kalshi log loss |
+|---|---:|---:|---:|---:|
+| **ITF, July–December** | 3,782 | **+0.488 ± 0.041** | 0.5486 | 0.5518 |
+| ITF by month, Jul → Dec | 452 / 441 / 836 / 870 / 718 / 465 | +0.66, +0.56, +0.38, +0.33, +0.55, +0.57 | | |
+| ITF men / women | 1,925 / 1,857 | +0.54 ± 0.06 / +0.42 ± 0.06 | | |
+| Challenger | 801 | +0.18 ± 0.08 | 0.6391 | 0.5723 |
+| Tour | 933 | −0.01 ± 0.07 | 0.7336 | 0.6175 |
+
+On ITF doubles the model alone is as good as the traded price, and they know different things: a
+blend fitted on July–September (0.62 on the price logit, 0.71 on the model logit) scores 0.5114 on
+October–December against 0.5381 for the price and 0.5377 for the model. With a favourite-longshot
+control the share is +0.597 ± 0.042 (the control itself is +0.211 ± 0.023: these prices
+underrate favourites, a separate effect).
+
+**Returns, ITF doubles, July–December 2026** (95% bootstrap intervals over matches):
+
+| Minimum edge | Maker: bets | staked | return | interval | Taker: bets | staked | return | interval |
+|---:|---:|---:|---:|---|---:|---:|---:|---|
+| 0c | 3,895 | $174,536 | +12.0% | +6.3 to +17.9 | 2,908 | $162,563 | +11.9% | +6.1 to +17.4 |
+| 6c | 3,000 | $112,007 | +21.7% | +13.9 to +29.9 | 2,030 | $112,534 | +16.4% | +9.1 to +24.2 |
+| 10c | 2,503 | $81,204 | +30.2% | +20.3 to +40.7 | 1,584 | $88,109 | +20.4% | +12.6 to +28.6 |
+| 15c | 2,011 | $54,618 | +46.5% | +32.9 to +59.4 | 1,154 | $62,544 | +30.0% | +19.8 to +40.6 |
+
+**X-25, baselines.** Every ITF pre-match trade with no model: makers −1.3% (−4.6 to +2.0), takers
+−1.3%. By what the model thought of the side taken, maker / taker: against by 6c or more −14.5% /
+−15.1%; against by 0–6c −1.3% / −2.2%; for by 0–6c −1.1% / +5.4%; for by 6c or more +21.7% /
++18.5%. Neither side of this market makes money on average; the model sorts both.
+
+**X-26, the months not used for tuning.** October–December at 6c: maker +14.6% (+3.8 to +25.1) on
+1,588 bets, taker +17.0% (+7.6 to +26.4) on 1,065. July–September: +30.1% and +15.6%. By month,
+maker: +46%, +44%, +16%, +11%, +15%, +20%; taker: +20%, +20%, +12%, +7%, +34%, +11%. Intervals
+clustered by day instead of by match: maker +21.7% (+14.0 to +29.1), taker +16.4% (+8.7 to
++23.9); October–December +14.6% (+4.5 to +24.6) and +17.0% (+8.1 to +26.7).
+
+**X-27, sensitivities at 6c (maker / taker).** At least 4 hours before the close +23.5% / +14.3%;
+at least 6 hours +26.3% / +12.5%; within 6 hours of listing +16.1% (−0.1 to +33.9) / +10.2% (−5.9
+to +26.8); trades made the day before +32.9% / +19.6%; on the day +17.4% / +14.5%. Bars with
+takers on one side only +20.8% / +12.3%. Men +27.3% / +18.6%; women +15.2% / +14.2%. All four
+players with a singles record +21.6% / +13.5%; otherwise +22.1% / +29.2%. Plain probability
+instead of integrated +19.6% / +17.1%. Variance below the median +18.9% / +10.0%; above +25.0% /
++22.3%. Maker price 1 / 2 / 3 cents worse than the print: +20.1% / +18.7% / +17.9%. Taker slippage
+0 / 2 / 3 cents: +18.5% / +15.1% / +13.3%. By price paid, the model's selection beats the
+all-trades return in every band on both sides (`reports/DOUBLES.md` section 5).
+
+**X-28, closer to the start (not in any headline).** 2–2.5 hours before the close: +17.0% / +13.5%.
+1.5–2 hours (some of these trades are in play): +24.9% / +22.7% on $97,000 / $81,000 staked.
+1–1.5 hours (many in play): +18.9% / +15.4% on $384,000 / $316,000. In-play trades can only hurt
+the model (it does not know the score), so the edge does not look confined to stale early prices,
+and the capacity near the start is several times the headline's.
+
+**X-29, where it comes from.** Matches where some player has no earlier doubles match on record:
+share +0.67 ± 0.07 (model log loss 0.4724 against Kalshi's 0.5198); where every player has one:
++0.39 ± 0.05. Highest-variance third +0.59, lowest +0.33. The price is weakest exactly where
+there is no doubles form to look at and the only guide is how good the four players are at
+singles, which the Part 1 model knows from 480,000 matches and Pinnacle's lines. Months with more
+pre-match volume had lower shares (September and October: 165 and 179 median contracts, shares
++0.38 and +0.33; other months 31–71 contracts, +0.55 to +0.66).
+
+**Challenger and tour doubles.** Challenger: share +0.18 ± 0.08, maker +19.7% (+2.5 to +37.1) on
+675 bets, taker +2.9% (−16.7 to +20.6). Suggestive, small, and the model is far worse than the
+price there (0.639 against 0.572): doubles specialists, for whom singles skill says little.
+Tour: nothing (share −0.01; taker −10.0%). **L-09:** tour doubles events before 20 June 2026 were
+priced without singles skills (the snapshots start then), so the tour row understates the model;
+it is not the target.
+
+## 19. Verification
+
+* `tests/test_doubles_no_lookahead.py` passes (and found B-06).
+* The headline was recomputed from the raw parquet files by a separate script that shares no code
+  with the backtest: maker 3,000 bets, $112,007 staked, $24,274 profit, +21.67%; taker 2,030 bets,
+  $112,534, $18,503, +16.44%. Same as `reports/doubles_bt.json`.
+* Plain check with no machinery: where takers paid an average 39c for a side the model put at 61%,
+  it won 50.8% of 1,826 times; where they paid 68c for a side the model put at 42%, it won 48.6%
+  of 2,503 times.
+
+## 20. Limitations
+
+* **L-10. Size.** This is a very small market. Median pre-match volume is 99 contracts a match;
+  the median bet in the backtest is 26 contracts as maker and 59 as taker. With the caps used
+  (100 a bar, 500 a side) the whole five and a half months is $24,274 of maker profit or $18,503
+  of taker profit at 6c, and only if every qualifying print were ours.
+* **L-11. Maker fills** are assumed (A-08), and the taker test assumes the price a taker got was
+  there for us too. Both are optimistic about how much of the tape one account captures.
+* **L-12. Five and a half months, one venue.** The singles edge in Part 1 lasted six months and
+  died when volume rose thirty-fold. Doubles volume has not risen, but X-29 shows the same
+  direction: more volume, less edge.
+* **L-13. No start times,** so the last hour before the match is outside the headline.
+* **L-14. Live use needs fresh singles results every day.** The prior is only as current as the
+  Valuebetennis file; a hole like May 2026 (L-01) would degrade it.
+* **L-15.** No pair-chemistry term, no surface, no doubles results from outside Kalshi's listings.
+
+## 21. Bottom line
+
+On Kalshi ITF doubles the model is as accurate as the traded price and knows about half of what
+the price is missing; a blend of the two beats either by a wide margin. Bets placed on its
+disagreements made +22% as maker and +16% as taker after fees over July–December 2026, +15% and
++17% in the three months that played no part in choosing parameters, with every month positive.
+It works because pairings are ad hoc, the market is tiny, and the players' singles level is
+known precisely from elsewhere. It is worth paper-trading now and, given the stake sizes
+involved, cheap to try with real money after that.

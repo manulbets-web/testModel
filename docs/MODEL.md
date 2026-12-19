@@ -111,3 +111,31 @@ never inputs. The exchange backtests add a stricter variant that only uses trade
 | window | history kept | 1,095 days | fixed |
 
 Every tuning run is in `logs/runs.jsonl` and tabulated in `docs/LOG.md`.
+
+## Doubles: the same idea on a pair graph
+
+Added 19 December 2026 (`graphbt/doubles.py`; the reasoning and every run are in `docs/LOG.md` part 2).
+
+```
+d = δ_a1 + δ_a2 − δ_b1 − δ_b2            P(pair a wins) = σ(d)
+δ_i ~ N(β · θ_i, τ²)                      θ_i = the player's singles skill that day, from the model above
+δ_i ~ N(μ_level, τ_u²)                    players with no singles record
+```
+
+A match is a hyperedge on four players (incidence row +1, +1, −1, −1). Partners change from week
+to week, so a rating per pair has almost nothing to learn from, while a rating per player learns
+from every pairing the player has been in. The singles model supplies the prior, so the doubles
+model starts from what is already known about each player and only has to learn how his doubles
+differs. Inference is the same Newton iteration on a (hypergraph) Laplacian; Var(d) = bᵀA⁻¹b is
+the effective resistance of the match and discounts the price exactly as in singles.
+
+| Symbol | Meaning | Value | How set |
+|---|---|---:|---|
+| β | loading of singles skill in the prior mean | 0.45 | tuned on July–September 2026 |
+| τ | player sd around β·θ | 0.6 | tuned on July–September 2026 |
+| τ_u | sd of a no-singles player around the level mean | 2.0 | tuned on July–September 2026 |
+| τ_g | sd of the level means | 2.0 | fixed |
+| half-life | age weight of a doubles result | 240 days | fixed (no effect with 5½ months of data) |
+
+A trade made on UTC day T is priced from singles matches dated before T and doubles matches whose
+market closed before 00:00 UTC of T.

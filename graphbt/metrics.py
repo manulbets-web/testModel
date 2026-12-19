@@ -29,12 +29,15 @@ def logloss(y, p):
 
 def slope(y, z):
     """Logistic regression y ~ b*z (no intercept): calibration slope of a logit forecast."""
-    b = 1.0
-    for _ in range(30):
-        p = sigmoid(b * z)
+    b = 0.0                       # Newton from zero: the log likelihood is concave, and a start at 1 can overshoot when z is wide
+    for _ in range(50):
+        p = sigmoid(np.clip(b * z, -30, 30))
         g = np.sum((y - p) * z)
         h = np.sum(p * (1 - p) * z * z)
-        b += g / max(h, 1e-9)
+        step = g / max(h, 1e-9)
+        b += float(np.clip(step, -0.5, 0.5))
+        if abs(step) < 1e-10:
+            break
     return b
 
 

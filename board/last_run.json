@@ -1,0 +1,13 @@
+{
+ "run_utc": "2026-12-20T04:31Z",
+ "active": 1,
+ "pre_match": 1,
+ "new_orders": 2,
+ "graded_now": 0,
+ "settled_history": 9543,
+ "latest_single": "2026-12-19",
+ "valuebetennis": {
+  "2025": "80,412 matches to 2025-12-31",
+  "2026": "87,492 matches to 2026-12-19"
+ }
+}

@@ -1,0 +1,163 @@
+{'taker_rows': 93652, 'rows_with_a_same_day_or_previous_day_state': 89148, 'events': {'Challenger': 801, 'ITF': 3782, 'Tour': 933}, 'state_share': {'cur': 0.6615515771526002, 'prev': 0.33844842284739984}, 'period': ['2025-11-09', '2026-12-16']}
+ITF                                                        {'n': 3782, 'share': 0.4881, 'se': 0.0405, 'll_model': 0.5486, 'll_kalshi': 0.5518, 'mean_abs_gap': 0.1359, 'median_prematch_contracts': 99.07}
+ITF|month 2026-07                                          {'n': 452, 'share': 0.6613, 'se': 0.0978, 'll_model': 0.5248, 'll_kalshi': 0.5653, 'mean_abs_gap': 0.1681, 'median_prematch_contracts': 30.855}
+ITF|month 2026-08                                          {'n': 441, 'share': 0.5645, 'se': 0.118, 'll_model': 0.5787, 'll_kalshi': 0.5921, 'mean_abs_gap': 0.1462, 'median_prematch_contracts': 71.0}
+ITF|month 2026-09                                          {'n': 836, 'share': 0.3757, 'se': 0.0862, 'll_model': 0.5722, 'll_kalshi': 0.5567, 'mean_abs_gap': 0.1345, 'median_prematch_contracts': 165.05}
+ITF|month 2026-10                                          {'n': 870, 'share': 0.3314, 'se': 0.0911, 'll_model': 0.5468, 'll_kalshi': 0.5283, 'mean_abs_gap': 0.1311, 'median_prematch_contracts': 179.155}
+ITF|month 2026-11                                          {'n': 718, 'share': 0.5454, 'se': 0.09, 'll_model': 0.5406, 'll_kalshi': 0.5571, 'mean_abs_gap': 0.1295, 'median_prematch_contracts': 56.215}
+ITF|month 2026-12                                          {'n': 465, 'share': 0.572, 'se': 0.1283, 'll_model': 0.5164, 'll_kalshi': 0.5272, 'mean_abs_gap': 0.1158, 'median_prematch_contracts': 55.1}
+ITF|men                                                    {'n': 1925, 'share': 0.5398, 'se': 0.055, 'll_model': 0.5662, 'll_kalshi': 0.5786, 'mean_abs_gap': 0.143, 'median_prematch_contracts': 88.24}
+ITF|women                                                  {'n': 1857, 'share': 0.4242, 'se': 0.0597, 'll_model': 0.5304, 'll_kalshi': 0.524, 'mean_abs_gap': 0.1285, 'median_prematch_contracts': 106.5}
+ITF|all four players have a singles record                 {'n': 3116, 'share': 0.4664, 'se': 0.0468, 'll_model': 0.5497, 'll_kalshi': 0.5509, 'mean_abs_gap': 0.129, 'median_prematch_contracts': 98.1}
+ITF|a player without a singles record                      {'n': 666, 'share': 0.5583, 'se': 0.0805, 'll_model': 0.5433, 'll_kalshi': 0.556, 'mean_abs_gap': 0.1678, 'median_prematch_contracts': 103.88}
+ITF|variance low (median 0.87)                             {'n': 1261, 'share': 0.3319, 'se': 0.0839, 'll_model': 0.6002, 'll_kalshi': 0.5827, 'mean_abs_gap': 0.1163, 'median_prematch_contracts': 127.0}
+ITF|variance mid (median 1.10)                             {'n': 1260, 'share': 0.4567, 'se': 0.0729, 'll_model': 0.5272, 'll_kalshi': 0.5296, 'mean_abs_gap': 0.1295, 'median_prematch_contracts': 110.035}
+ITF|variance high (median 1.41)                            {'n': 1261, 'share': 0.5919, 'se': 0.0593, 'll_model': 0.5183, 'll_kalshi': 0.5431, 'mean_abs_gap': 0.1619, 'median_prematch_contracts': 71.47}
+ITF|every player has a doubles match on record             {'n': 2805, 'share': 0.3921, 'se': 0.0506, 'll_model': 0.5751, 'll_kalshi': 0.5629, 'mean_abs_gap': 0.128, 'median_prematch_contracts': 114.09}
+ITF|a player with no doubles match on record               {'n': 977, 'share': 0.6661, 'se': 0.0657, 'll_model': 0.4724, 'll_kalshi': 0.5198, 'mean_abs_gap': 0.1586, 'median_prematch_contracts': 64.17}
+ITF|with favourite-longshot control                        {'n': 3782, 'share': 0.5972, 'se': 0.0417, 'flb_coef': 0.2112, 'flb_se': 0.0232}
+ITF|blend fitted Jul-Sep, scored Oct-Dec                   {'w_price': 0.6208, 'w_model': 0.7083, 'n_test': 2053, 'll_blend': 0.5114, 'll_kalshi': 0.5381, 'll_model': 0.5377}
+Challenger                                                 {'n': 801, 'share': 0.1784, 'se': 0.076, 'll_model': 0.6391, 'll_kalshi': 0.5723, 'mean_abs_gap': 0.1641, 'median_prematch_contracts': 43.96}
+Tour                                                       {'n': 933, 'share': -0.0132, 'se': 0.071, 'll_model': 0.7336, 'll_kalshi': 0.6175, 'mean_abs_gap': 0.1669, 'median_prematch_contracts': 780.58}
+ITF|maker|thr0.00            {'bets': 3895, 'staked': 174536.25, 'roi': 0.12, 'roi_ci95': [0.063, 0.179], 'median_contracts_available': 30.0}
+ITF|maker|thr0.02            {'bets': 3582, 'staked': 150168.5781, 'roi': 0.1548, 'roi_ci95': [0.094, 0.216], 'median_contracts_available': 28.105}
+ITF|maker|thr0.04            {'bets': 3258, 'staked': 130038.1719, 'roi': 0.1866, 'roi_ci95': [0.116, 0.258], 'median_contracts_available': 27.0}
+ITF|maker|thr0.06            {'bets': 3000, 'staked': 112007.1406, 'roi': 0.2167, 'roi_ci95': [0.139, 0.299], 'median_contracts_available': 25.99}
+ITF|maker|thr0.08            {'bets': 2729, 'staked': 95088.3906, 'roi': 0.2512, 'roi_ci95': [0.161, 0.341], 'median_contracts_available': 24.11}
+ITF|maker|thr0.10            {'bets': 2503, 'staked': 81203.8438, 'roi': 0.3019, 'roi_ci95': [0.203, 0.407], 'median_contracts_available': 22.0}
+ITF|maker|thr0.15            {'bets': 2011, 'staked': 54617.625, 'roi': 0.4655, 'roi_ci95': [0.329, 0.594], 'median_contracts_available': 18.0}
+ITF|taker|thr0.00            {'bets': 2908, 'staked': 162562.5625, 'roi': 0.1186, 'roi_ci95': [0.061, 0.174], 'median_contracts_available': 62.0}
+ITF|taker|thr0.02            {'bets': 2589, 'staked': 144520.25, 'roi': 0.1362, 'roi_ci95': [0.075, 0.196], 'median_contracts_available': 63.38}
+ITF|taker|thr0.04            {'bets': 2285, 'staked': 127470.0781, 'roi': 0.1555, 'roi_ci95': [0.089, 0.226], 'median_contracts_available': 61.0}
+ITF|taker|thr0.06            {'bets': 2030, 'staked': 112534.0625, 'roi': 0.1644, 'roi_ci95': [0.091, 0.242], 'median_contracts_available': 58.675}
+ITF|taker|thr0.08            {'bets': 1794, 'staked': 98691.1719, 'roi': 0.1885, 'roi_ci95': [0.11, 0.265], 'median_contracts_available': 55.97}
+ITF|taker|thr0.10            {'bets': 1584, 'staked': 88109.0234, 'roi': 0.2039, 'roi_ci95': [0.126, 0.286], 'median_contracts_available': 59.04}
+ITF|taker|thr0.15            {'bets': 1154, 'staked': 62544.2891, 'roi': 0.3003, 'roi_ci95': [0.198, 0.406], 'median_contracts_available': 66.015}
+Challenger|maker|thr0.00     {'bets': 841, 'staked': 25638.2188, 'roi': 0.1624, 'roi_ci95': [0.008, 0.313], 'median_contracts_available': 24.42}
+Challenger|maker|thr0.02     {'bets': 793, 'staked': 23054.1016, 'roi': 0.2078, 'roi_ci95': [0.059, 0.365], 'median_contracts_available': 22.65}
+Challenger|maker|thr0.04     {'bets': 730, 'staked': 20245.9336, 'roi': 0.2311, 'roi_ci95': [0.074, 0.414], 'median_contracts_available': 19.8}
+Challenger|maker|thr0.06     {'bets': 675, 'staked': 18011.2793, 'roi': 0.197, 'roi_ci95': [0.025, 0.371], 'median_contracts_available': 19.15}
+Challenger|maker|thr0.08     {'bets': 609, 'staked': 16353.6914, 'roi': 0.1731, 'roi_ci95': [-0.021, 0.342], 'median_contracts_available': 17.27}
+Challenger|maker|thr0.10     {'bets': 551, 'staked': 14172.498, 'roi': 0.1708, 'roi_ci95': [-0.033, 0.377], 'median_contracts_available': 17.27}
+Challenger|maker|thr0.15     {'bets': 446, 'staked': 10729.3037, 'roi': 0.2374, 'roi_ci95': [-0.011, 0.487], 'median_contracts_available': 16.32}
+Challenger|taker|thr0.00     {'bets': 527, 'staked': 20588.2246, 'roi': 0.0114, 'roi_ci95': [-0.137, 0.149], 'median_contracts_available': 20.97}
+Challenger|taker|thr0.02     {'bets': 477, 'staked': 17728.7617, 'roi': 0.0308, 'roi_ci95': [-0.133, 0.191], 'median_contracts_available': 22.0}
+Challenger|taker|thr0.04     {'bets': 417, 'staked': 15553.333, 'roi': 0.0316, 'roi_ci95': [-0.146, 0.211], 'median_contracts_available': 24.0}
+Challenger|taker|thr0.06     {'bets': 372, 'staked': 13565.2598, 'roi': 0.0291, 'roi_ci95': [-0.167, 0.206], 'median_contracts_available': 22.09}
+Challenger|taker|thr0.08     {'bets': 339, 'staked': 11954.9375, 'roi': 0.0581, 'roi_ci95': [-0.145, 0.263], 'median_contracts_available': 22.14}
+Challenger|taker|thr0.10     {'bets': 298, 'staked': 9837.792, 'roi': 0.0539, 'roi_ci95': [-0.179, 0.3], 'median_contracts_available': 21.275}
+Challenger|taker|thr0.15     {'bets': 211, 'staked': 7006.9731, 'roi': 0.1101, 'roi_ci95': [-0.199, 0.422], 'median_contracts_available': 18.0}
+Tour|maker|thr0.00           {'bets': 1188, 'staked': 96005.4844, 'roi': 0.033, 'roi_ci95': [-0.063, 0.126], 'median_contracts_available': 169.57}
+Tour|maker|thr0.02           {'bets': 1134, 'staked': 87637.5625, 'roi': 0.0226, 'roi_ci95': [-0.073, 0.118], 'median_contracts_available': 152.435}
+Tour|maker|thr0.04           {'bets': 1075, 'staked': 80111.5938, 'roi': 0.0208, 'roi_ci95': [-0.078, 0.117], 'median_contracts_available': 148.8}
+Tour|maker|thr0.06           {'bets': 1014, 'staked': 72706.125, 'roi': 0.0236, 'roi_ci95': [-0.086, 0.132], 'median_contracts_available': 141.19}
+Tour|maker|thr0.08           {'bets': 945, 'staked': 64144.6719, 'roi': 0.0269, 'roi_ci95': [-0.08, 0.141], 'median_contracts_available': 127.84}
+Tour|maker|thr0.10           {'bets': 884, 'staked': 58242.8594, 'roi': 0.0408, 'roi_ci95': [-0.077, 0.177], 'median_contracts_available': 120.635}
+Tour|maker|thr0.15           {'bets': 720, 'staked': 41616.5312, 'roi': 0.0829, 'roi_ci95': [-0.065, 0.236], 'median_contracts_available': 111.71}
+Tour|taker|thr0.00           {'bets': 843, 'staked': 92677.3359, 'roi': -0.0821, 'roi_ci95': [-0.166, 0.003], 'median_contracts_available': 236.56}
+Tour|taker|thr0.02           {'bets': 786, 'staked': 83507.5, 'roi': -0.0895, 'roi_ci95': [-0.178, 0.0], 'median_contracts_available': 232.765}
+Tour|taker|thr0.04           {'bets': 724, 'staked': 74802.7656, 'roi': -0.1009, 'roi_ci95': [-0.193, -0.005], 'median_contracts_available': 229.915}
+Tour|taker|thr0.06           {'bets': 654, 'staked': 65581.3594, 'roi': -0.0997, 'roi_ci95': [-0.205, 0.006], 'median_contracts_available': 230.835}
+Tour|taker|thr0.08           {'bets': 597, 'staked': 56188.4766, 'roi': -0.0988, 'roi_ci95': [-0.216, 0.019], 'median_contracts_available': 221.36}
+Tour|taker|thr0.10           {'bets': 538, 'staked': 49480.4922, 'roi': -0.112, 'roi_ci95': [-0.227, 0.0], 'median_contracts_available': 219.41}
+Tour|taker|thr0.15           {'bets': 405, 'staked': 30910.5781, 'roi': -0.121, 'roi_ci95': [-0.283, 0.041], 'median_contracts_available': 188.45}
+ITF|maker|all trades, no model               {'bets': 5815, 'staked': 398534.9375, 'roi': -0.013, 'roi_ci95': [-0.046, 0.02], 'median_contracts_available': 54.36}
+ITF|maker|model against by 6c+               {'bets': 2323, 'staked': 187586.875, 'roi': -0.1453, 'roi_ci95': [-0.191, -0.094], 'median_contracts_available': 61.48}
+ITF|maker|model against by 0-6c              {'bets': 1804, 'staked': 86314.6328, 'roi': -0.0131, 'roi_ci95': [-0.071, 0.041], 'median_contracts_available': 29.0}
+ITF|maker|model for by 0-6c                  {'bets': 1836, 'staked': 78748.7656, 'roi': -0.0106, 'roi_ci95': [-0.077, 0.053], 'median_contracts_available': 27.05}
+ITF|maker|model for by 6c+                   {'bets': 3000, 'staked': 112007.1406, 'roi': 0.2167, 'roi_ci95': [0.143, 0.295], 'median_contracts_available': 25.99}
+ITF|taker|all trades, no model               {'bets': 5815, 'staked': 382717.375, 'roi': -0.0131, 'roi_ci95': [-0.048, 0.021], 'median_contracts_available': 54.36}
+ITF|taker|model against by 6c+               {'bets': 3155, 'staked': 188807.2812, 'roi': -0.151, 'roi_ci95': [-0.199, -0.104], 'median_contracts_available': 26.87}
+ITF|taker|model against by 0-6c              {'bets': 1884, 'staked': 74480.4453, 'roi': -0.0224, 'roi_ci95': [-0.086, 0.04], 'median_contracts_available': 27.05}
+ITF|taker|model for by 0-6c                  {'bets': 1755, 'staked': 66560.4297, 'roi': 0.0542, 'roi_ci95': [-0.023, 0.13], 'median_contracts_available': 29.05}
+ITF|taker|model for by 6c+                   {'bets': 2143, 'staked': 117170.6406, 'roi': 0.1848, 'roi_ci95': [0.11, 0.257], 'median_contracts_available': 62.0}
+Challenger|maker|all trades, no model        {'bets': 1253, 'staked': 47128.9297, 'roi': 0.0479, 'roi_ci95': [-0.048, 0.146], 'median_contracts_available': 26.63}
+Challenger|maker|model against by 6c+        {'bets': 428, 'staked': 20236.0391, 'roi': -0.0687, 'roi_ci95': [-0.207, 0.081], 'median_contracts_available': 24.48}
+Challenger|maker|model against by 0-6c       {'bets': 290, 'staked': 7751.0527, 'roi': -0.0057, 'roi_ci95': [-0.22, 0.226], 'median_contracts_available': 14.025}
+Challenger|maker|model for by 0-6c           {'bets': 320, 'staked': 10356.6875, 'roi': 0.074, 'roi_ci95': [-0.124, 0.314], 'median_contracts_available': 26.325}
+Challenger|maker|model for by 6c+            {'bets': 675, 'staked': 18011.2793, 'roi': 0.197, 'roi_ci95': [0.034, 0.365], 'median_contracts_available': 19.15}
+Challenger|taker|all trades, no model        {'bets': 1253, 'staked': 61696.6289, 'roi': -0.0606, 'roi_ci95': [-0.136, 0.013], 'median_contracts_available': 26.63}
+Challenger|taker|model against by 6c+        {'bets': 710, 'staked': 35584.1914, 'roi': -0.1355, 'roi_ci95': [-0.237, -0.044], 'median_contracts_available': 19.505}
+Challenger|taker|model against by 0-6c       {'bets': 314, 'staked': 12425.3311, 'roi': -0.0291, 'roi_ci95': [-0.195, 0.134], 'median_contracts_available': 24.04}
+Challenger|taker|model for by 0-6c           {'bets': 283, 'staked': 9903.7168, 'roi': -0.0296, 'roi_ci95': [-0.222, 0.145], 'median_contracts_available': 13.35}
+Challenger|taker|model for by 6c+            {'bets': 388, 'staked': 14312.4805, 'roi': 0.0365, 'roi_ci95': [-0.146, 0.227], 'median_contracts_available': 24.81}
+Tour|maker|all trades, no model              {'bets': 1750, 'staked': 192690.9375, 'roi': 0.0233, 'roi_ci95': [-0.037, 0.088], 'median_contracts_available': 291.145}
+Tour|maker|model against by 6c+              {'bets': 741, 'staked': 92625.875, 'roi': 0.0397, 'roi_ci95': [-0.041, 0.117], 'median_contracts_available': 226.05}
+Tour|maker|model against by 0-6c             {'bets': 459, 'staked': 35804.0391, 'roi': -0.018, 'roi_ci95': [-0.145, 0.095], 'median_contracts_available': 115.09}
+Tour|maker|model for by 0-6c                 {'bets': 465, 'staked': 37133.1992, 'roi': 0.073, 'roi_ci95': [-0.051, 0.184], 'median_contracts_available': 119.36}
+Tour|maker|model for by 6c+                  {'bets': 1014, 'staked': 72706.125, 'roi': 0.0236, 'roi_ci95': [-0.078, 0.131], 'median_contracts_available': 141.19}
+Tour|taker|all trades, no model              {'bets': 1750, 'staked': 234285.1875, 'roi': -0.0448, 'roi_ci95': [-0.094, 0.0], 'median_contracts_available': 291.145}
+Tour|taker|model against by 6c+              {'bets': 1055, 'staked': 130963.2188, 'roi': -0.0337, 'roi_ci95': [-0.09, 0.029], 'median_contracts_available': 152.67}
+Tour|taker|model against by 0-6c             {'bets': 458, 'staked': 42948.3672, 'roi': -0.088, 'roi_ci95': [-0.197, 0.017], 'median_contracts_available': 122.68}
+Tour|taker|model for by 0-6c                 {'bets': 455, 'staked': 41318.75, 'roi': -0.0198, 'roi_ci95': [-0.131, 0.084], 'median_contracts_available': 114.45}
+Tour|taker|model for by 6c+                  {'bets': 681, 'staked': 68278.1094, 'roi': -0.0756, 'roi_ci95': [-0.175, 0.035], 'median_contracts_available': 246.6}
+ITF|maker|base                                                 {'bets': 3000, 'staked': 112007.1406, 'roi': 0.2167, 'roi_ci95': [0.139, 0.297], 'median_contracts_available': 25.99}
+ITF|taker|base                                                 {'bets': 2030, 'staked': 112534.0625, 'roi': 0.1644, 'roi_ci95': [0.096, 0.234], 'median_contracts_available': 58.675}
+ITF|maker|at least 4 h before the close                        {'bets': 2241, 'staked': 74928.9688, 'roi': 0.2355, 'roi_ci95': [0.147, 0.329], 'median_contracts_available': 20.1}
+ITF|taker|at least 4 h before the close                        {'bets': 1534, 'staked': 78044.6641, 'roi': 0.1429, 'roi_ci95': [0.058, 0.229], 'median_contracts_available': 50.0}
+ITF|maker|at least 6 h before the close                        {'bets': 1710, 'staked': 55899.5703, 'roi': 0.2634, 'roi_ci95': [0.152, 0.368], 'median_contracts_available': 17.335}
+ITF|taker|at least 6 h before the close                        {'bets': 1177, 'staked': 56094.4141, 'roi': 0.1248, 'roi_ci95': [0.018, 0.228], 'median_contracts_available': 43.39}
+ITF|maker|within 6 h of listing                                {'bets': 691, 'staked': 16155.9746, 'roi': 0.1606, 'roi_ci95': [-0.001, 0.339], 'median_contracts_available': 11.0}
+ITF|taker|within 6 h of listing                                {'bets': 458, 'staked': 17299.9336, 'roi': 0.1015, 'roi_ci95': [-0.059, 0.268], 'median_contracts_available': 24.445}
+ITF|maker|trades on the day of the match only                  {'bets': 2462, 'staked': 79110.6406, 'roi': 0.1744, 'roi_ci95': [0.093, 0.262], 'median_contracts_available': 21.005}
+ITF|taker|trades on the day of the match only                  {'bets': 1637, 'staked': 81211.9062, 'roi': 0.1447, 'roi_ci95': [0.064, 0.217], 'median_contracts_available': 51.31}
+ITF|maker|trades on the day before only                        {'bets': 1031, 'staked': 37868.6484, 'roi': 0.3293, 'roi_ci95': [0.183, 0.486], 'median_contracts_available': 25.23}
+ITF|taker|trades on the day before only                        {'bets': 647, 'staked': 35408.4609, 'roi': 0.1962, 'roi_ci95': [0.063, 0.338], 'median_contracts_available': 48.0}
+ITF|maker|bars with takers on one side only                    {'bets': 2925, 'staked': 104447.2031, 'roi': 0.2077, 'roi_ci95': [0.129, 0.288], 'median_contracts_available': 24.0}
+ITF|taker|bars with takers on one side only                    {'bets': 1927, 'staked': 100889.5156, 'roi': 0.1232, 'roi_ci95': [0.053, 0.202], 'median_contracts_available': 55.0}
+ITF|maker|men                                                  {'bets': 1572, 'staked': 59629.543, 'roi': 0.2735, 'roi_ci95': [0.173, 0.376], 'median_contracts_available': 25.855}
+ITF|taker|men                                                  {'bets': 1026, 'staked': 57412.293, 'roi': 0.1861, 'roi_ci95': [0.078, 0.292], 'median_contracts_available': 60.5}
+ITF|maker|women                                                {'bets': 1428, 'staked': 52376.0859, 'roi': 0.1521, 'roi_ci95': [0.037, 0.269], 'median_contracts_available': 25.99}
+ITF|taker|women                                                {'bets': 1004, 'staked': 55119.9062, 'roi': 0.1419, 'roi_ci95': [0.047, 0.246], 'median_contracts_available': 55.4}
+ITF|maker|all four players have a singles record               {'bets': 2401, 'staked': 92263.1719, 'roi': 0.2158, 'roi_ci95': [0.127, 0.302], 'median_contracts_available': 25.98}
+ITF|taker|all four players have a singles record               {'bets': 1614, 'staked': 91152.8906, 'roi': 0.1346, 'roi_ci95': [0.058, 0.214], 'median_contracts_available': 57.0}
+ITF|maker|a player without a singles record                    {'bets': 600, 'staked': 19738.5938, 'roi': 0.2211, 'roi_ci95': [0.052, 0.39], 'median_contracts_available': 25.805}
+ITF|taker|a player without a singles record                    {'bets': 417, 'staked': 21379.7695, 'roi': 0.2918, 'roi_ci95': [0.135, 0.457], 'median_contracts_available': 64.02}
+ITF|maker|Jul-Sep (parameters were tuned on these months)      {'bets': 1412, 'staked': 50878.3516, 'roi': 0.3013, 'roi_ci95': [0.188, 0.426], 'median_contracts_available': 30.36}
+ITF|taker|Jul-Sep (parameters were tuned on these months)      {'bets': 965, 'staked': 43935.6562, 'roi': 0.1563, 'roi_ci95': [0.033, 0.268], 'median_contracts_available': 43.08}
+ITF|maker|Oct-Dec (not used for tuning)                        {'bets': 1588, 'staked': 61125.6016, 'roi': 0.1464, 'roi_ci95': [0.038, 0.251], 'median_contracts_available': 18.885}
+ITF|taker|Oct-Dec (not used for tuning)                        {'bets': 1065, 'staked': 68598.1172, 'roi': 0.1697, 'roi_ci95': [0.076, 0.264], 'median_contracts_available': 75.46}
+ITF|maker|variance below median                                {'bets': 1452, 'staked': 62003.1406, 'roi': 0.1891, 'roi_ci95': [0.086, 0.291], 'median_contracts_available': 28.3}
+ITF|taker|variance below median                                {'bets': 963, 'staked': 54268.1719, 'roi': 0.0999, 'roi_ci95': [-0.012, 0.204], 'median_contracts_available': 62.0}
+ITF|maker|variance above median                                {'bets': 1563, 'staked': 50132.8672, 'roi': 0.2498, 'roi_ci95': [0.13, 0.37], 'median_contracts_available': 23.0}
+ITF|taker|variance above median                                {'bets': 1073, 'staked': 58355.7266, 'roi': 0.2227, 'roi_ci95': [0.118, 0.316], 'median_contracts_available': 53.2}
+ITF|maker|2 to 2.5 h before the close (not in the headline)    {'bets': 1222, 'staked': 31942.1523, 'roi': 0.1699, 'roi_ci95': [0.031, 0.311], 'median_contracts_available': 14.455, 'roi_all_trades': -0.0238}
+ITF|taker|2 to 2.5 h before the close (not in the headline)    {'bets': 769, 'staked': 34051.9219, 'roi': 0.1349, 'roi_ci95': [0.009, 0.274], 'median_contracts_available': 45.0, 'roi_all_trades': -0.0019}
+ITF|maker|1.5 to 2 h before the close (some in play)           {'bets': 2224, 'staked': 97291.8594, 'roi': 0.2491, 'roi_ci95': [0.163, 0.335], 'median_contracts_available': 38.85, 'roi_all_trades': -0.0053}
+ITF|taker|1.5 to 2 h before the close (some in play)           {'bets': 1539, 'staked': 81434.5938, 'roi': 0.2273, 'roi_ci95': [0.126, 0.321], 'median_contracts_available': 57.88, 'roi_all_trades': -0.0219}
+ITF|maker|1 to 1.5 h before the close (many in play)           {'bets': 5919, 'staked': 384370.5, 'roi': 0.1886, 'roi_ci95': [0.145, 0.236], 'median_contracts_available': 135.47, 'roi_all_trades': 0.0022}
+ITF|taker|1 to 1.5 h before the close (many in play)           {'bets': 4309, 'staked': 316199.5, 'roi': 0.154, 'roi_ci95': [0.106, 0.205], 'median_contracts_available': 163.36, 'roi_all_trades': -0.0281}
+ITF|maker|whole period, interval clustered by day              {'days': 146, 'roi': 0.2167, 'roi_ci95': [0.14, 0.291]}
+ITF|taker|whole period, interval clustered by day              {'days': 143, 'roi': 0.1644, 'roi_ci95': [0.087, 0.239]}
+ITF|maker|Oct-Dec, interval clustered by day                   {'days': 71, 'roi': 0.1464, 'roi_ci95': [0.045, 0.246]}
+ITF|taker|Oct-Dec, interval clustered by day                   {'days': 71, 'roi': 0.1697, 'roi_ci95': [0.081, 0.267]}
+ITF|maker|price 0.01 worse than print                          {'bets': 2865, 'staked': 105688.9531, 'roi': 0.2011, 'roi_ci95': [0.123, 0.284], 'median_contracts_available': 24.5}
+ITF|maker|price 0.02 worse than print                          {'bets': 2729, 'staked': 100194.0469, 'roi': 0.1874, 'roi_ci95': [0.112, 0.266], 'median_contracts_available': 24.11}
+ITF|maker|price 0.03 worse than print                          {'bets': 2609, 'staked': 94355.75, 'roi': 0.1793, 'roi_ci95': [0.099, 0.269], 'median_contracts_available': 22.35}
+ITF|taker|slippage 0.00                                        {'bets': 2143, 'staked': 117170.6406, 'roi': 0.1848, 'roi_ci95': [0.117, 0.261], 'median_contracts_available': 62.0}
+ITF|taker|slippage 0.02                                        {'bets': 1908, 'staked': 107715.2969, 'roi': 0.1507, 'roi_ci95': [0.079, 0.226], 'median_contracts_available': 58.67}
+ITF|taker|slippage 0.03                                        {'bets': 1794, 'staked': 103547.0781, 'roi': 0.1327, 'roi_ci95': [0.057, 0.21], 'median_contracts_available': 55.97}
+ITF|maker|plain probability (no uncertainty discount)          {'bets': 2982, 'staked': 130815.2578, 'roi': 0.1957, 'roi_ci95': [0.128, 0.265], 'median_contracts_available': 28.035}
+ITF|taker|plain probability (no uncertainty discount)          {'bets': 2063, 'staked': 124584.9688, 'roi': 0.1711, 'roi_ci95': [0.101, 0.236], 'median_contracts_available': 55.0}
+ITF|maker|month 2026-07                                        {'bets': 421, 'staked': 12365.7178, 'roi': 0.4589, 'roi_ci95': [0.187, 0.767], 'median_contracts_available': 30.0}
+ITF|taker|month 2026-07                                        {'bets': 203, 'staked': 8222.4492, 'roi': 0.2004, 'roi_ci95': [-0.106, 0.534], 'median_contracts_available': 25.0}
+ITF|maker|month 2026-08                                        {'bets': 375, 'staked': 12845.666, 'roi': 0.4359, 'roi_ci95': [0.184, 0.698], 'median_contracts_available': 30.86}
+ITF|taker|month 2026-08                                        {'bets': 251, 'staked': 9848.3516, 'roi': 0.2023, 'roi_ci95': [-0.057, 0.457], 'median_contracts_available': 34.39}
+ITF|maker|month 2026-09                                        {'bets': 616, 'staked': 25664.8711, 'roi': 0.1582, 'roi_ci95': [0.021, 0.295], 'median_contracts_available': 30.535}
+ITF|taker|month 2026-09                                        {'bets': 511, 'staked': 25864.9062, 'roi': 0.1247, 'roi_ci95': [-0.014, 0.271], 'median_contracts_available': 66.1}
+ITF|maker|month 2026-10                                        {'bets': 651, 'staked': 28000.623, 'roi': 0.1116, 'roi_ci95': [-0.049, 0.268], 'median_contracts_available': 27.88}
+ITF|taker|month 2026-10                                        {'bets': 488, 'staked': 30998.6465, 'roi': 0.0748, 'roi_ci95': [-0.068, 0.22], 'median_contracts_available': 87.71}
+ITF|maker|month 2026-11                                        {'bets': 580, 'staked': 17349.3281, 'roi': 0.1508, 'roi_ci95': [-0.045, 0.35], 'median_contracts_available': 13.09}
+ITF|taker|month 2026-11                                        {'bets': 351, 'staked': 22552.4141, 'roi': 0.3407, 'roi_ci95': [0.198, 0.491], 'median_contracts_available': 58.26}
+ITF|maker|month 2026-12                                        {'bets': 357, 'staked': 15774.7979, 'roi': 0.2034, 'roi_ci95': [-0.013, 0.416], 'median_contracts_available': 22.51}
+ITF|taker|month 2026-12                                        {'bets': 226, 'staked': 15046.3789, 'roi': 0.1088, 'roi_ci95': [-0.105, 0.312], 'median_contracts_available': 57.505}
+ITF|maker|price paid 0.0-0.2                                   {'bets': 1235, 'staked': 9243.7275, 'roi': 1.4206, 'roi_ci95': [0.983, 1.9], 'median_contracts_available': 12.0, 'roi_all_trades': 0.7051}
+ITF|taker|price paid 0.0-0.2                                   {'bets': 619, 'staked': 10136.0547, 'roi': 0.4101, 'roi_ci95': [0.055, 0.809], 'median_contracts_available': 39.55, 'roi_all_trades': 0.1555}
+ITF|maker|price paid 0.2-0.4                                   {'bets': 1313, 'staked': 28082.082, 'roi': 0.3686, 'roi_ci95': [0.195, 0.544], 'median_contracts_available': 14.73, 'roi_all_trades': 0.0209}
+ITF|taker|price paid 0.2-0.4                                   {'bets': 846, 'staked': 31741.8125, 'roi': 0.1312, 'roi_ci95': [-0.017, 0.289], 'median_contracts_available': 48.0, 'roi_all_trades': -0.0155}
+ITF|maker|price paid 0.4-0.6                                   {'bets': 972, 'staked': 45176.3359, 'roi': 0.0316, 'roi_ci95': [-0.081, 0.147], 'median_contracts_available': 27.17, 'roi_all_trades': -0.1067}
+ITF|taker|price paid 0.4-0.6                                   {'bets': 827, 'staked': 49677.8789, 'roi': 0.1925, 'roi_ci95': [0.085, 0.294], 'median_contracts_available': 48.86, 'roi_all_trades': 0.0701}
+ITF|maker|price paid 0.6-0.8                                   {'bets': 554, 'staked': 36429.1055, 'roi': 0.1295, 'roi_ci95': [0.045, 0.213], 'median_contracts_available': 33.31, 'roi_all_trades': -0.0201}
+ITF|taker|price paid 0.6-0.8                                   {'bets': 452, 'staked': 33608.5859, 'roi': 0.1887, 'roi_ci95': [0.099, 0.268], 'median_contracts_available': 30.08, 'roi_all_trades': -0.0301}
+ITF|maker|price paid 0.8-1.0                                   {'bets': 137, 'staked': 10073.1699, 'roi': 0.0732, 'roi_ci95': [-0.057, 0.192], 'median_contracts_available': 30.46, 'roi_all_trades': -0.0266}
+ITF|taker|price paid 0.8-1.0                                   {'bets': 124, 'staked': 6535.5332, 'roi': 0.0459, 'roi_ci95': [-0.131, 0.164], 'median_contracts_available': 20.895, 'roi_all_trades': -0.098}

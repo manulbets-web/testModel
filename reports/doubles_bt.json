@@ -1,0 +1,1715 @@
+{
+ "model": "D1",
+ "taker_rows": 93652,
+ "rows_with_a_same_day_or_previous_day_state": 89148,
+ "events": {
+  "Challenger": 801,
+  "ITF": 3782,
+  "Tour": 933
+ },
+ "state_share": {
+  "cur": 0.6615515771526002,
+  "prev": 0.33844842284739984
+ },
+ "period": [
+  "2025-11-09",
+  "2026-12-16"
+ ],
+ "information_share": {
+  "ITF": {
+   "n": 3782,
+   "share": 0.48805720441944417,
+   "se": 0.04051288436912493,
+   "ll_model": 0.5485768643236556,
+   "ll_kalshi": 0.5517773729990842,
+   "mean_abs_gap": 0.13587751004475573,
+   "median_prematch_contracts": 99.06999969482422
+  },
+  "ITF|month 2026-07": {
+   "n": 452,
+   "share": 0.6612524396662973,
+   "se": 0.09783134079935356,
+   "ll_model": 0.5247542282266103,
+   "ll_kalshi": 0.5653198283903333,
+   "mean_abs_gap": 0.1681491093105675,
+   "median_prematch_contracts": 30.854999542236328
+  },
+  "ITF|month 2026-08": {
+   "n": 441,
+   "share": 0.564485663375961,
+   "se": 0.11796108420081138,
+   "ll_model": 0.5786841837061358,
+   "ll_kalshi": 0.5920968588585216,
+   "mean_abs_gap": 0.14621743292115655,
+   "median_prematch_contracts": 71.0
+  },
+  "ITF|month 2026-09": {
+   "n": 836,
+   "share": 0.3757164631727858,
+   "se": 0.08617529167300934,
+   "ll_model": 0.5721952795513126,
+   "ll_kalshi": 0.5567335855242525,
+   "mean_abs_gap": 0.13452912642849563,
+   "median_prematch_contracts": 165.0500030517578
+  },
+  "ITF|month 2026-10": {
+   "n": 870,
+   "share": 0.3313816167431531,
+   "se": 0.09110338113936824,
+   "ll_model": 0.5467990728066462,
+   "ll_kalshi": 0.5283081164166075,
+   "mean_abs_gap": 0.1311401093722796,
+   "median_prematch_contracts": 179.15499877929688
+  },
+  "ITF|month 2026-11": {
+   "n": 718,
+   "share": 0.5454039479985838,
+   "se": 0.0900109580149979,
+   "ll_model": 0.5405848074345854,
+   "ll_kalshi": 0.5570568171560681,
+   "mean_abs_gap": 0.12953750877892867,
+   "median_prematch_contracts": 56.21500015258789
+  },
+  "ITF|month 2026-12": {
+   "n": 465,
+   "share": 0.5720438110555904,
+   "se": 0.12832709551677915,
+   "ll_model": 0.5163843568054189,
+   "ll_kalshi": 0.5272228257950916,
+   "mean_abs_gap": 0.11577910002426507,
+   "median_prematch_contracts": 55.099998474121094
+  },
+  "ITF|men": {
+   "n": 1925,
+   "share": 0.5397715422047763,
+   "se": 0.055025958395904837,
+   "ll_model": 0.5661522066618455,
+   "ll_kalshi": 0.578606787133333,
+   "mean_abs_gap": 0.14301038704942445,
+   "median_prematch_contracts": 88.24000549316406
+  },
+  "ITF|women": {
+   "n": 1857,
+   "share": 0.4241760735207155,
+   "se": 0.059675916248467076,
+   "ll_model": 0.5303579445600499,
+   "ll_kalshi": 0.5239655139746208,
+   "mean_abs_gap": 0.1284834399133679,
+   "median_prematch_contracts": 106.5
+  },
+  "ITF|all four players have a singles record": {
+   "n": 3116,
+   "share": 0.4663837894254903,
+   "se": 0.04684927733909837,
+   "ll_model": 0.5497044473537744,
+   "ll_kalshi": 0.5508739011552285,
+   "mean_abs_gap": 0.12904478245915366,
+   "median_prematch_contracts": 98.0999984741211
+  },
+  "ITF|a player without a singles record": {
+   "n": 666,
+   "share": 0.558305403925404,
+   "se": 0.08048607569482684,
+   "ll_model": 0.5433012656421984,
+   "ll_kalshi": 0.5560044274517186,
+   "mean_abs_gap": 0.16784564691673184,
+   "median_prematch_contracts": 103.8800048828125
+  },
+  "ITF|variance low (median 0.87)": {
+   "n": 1261,
+   "share": 0.33193459801974295,
+   "se": 0.08387129356137757,
+   "ll_model": 0.600237611811403,
+   "ll_kalshi": 0.5826648342180155,
+   "mean_abs_gap": 0.11627335054974651,
+   "median_prematch_contracts": 127.0
+  },
+  "ITF|variance mid (median 1.10)": {
+   "n": 1260,
+   "share": 0.4567256069686352,
+   "se": 0.07287064093285522,
+   "ll_model": 0.5272026037360679,
+   "ll_kalshi": 0.5295588833205993,
+   "mean_abs_gap": 0.12945193874876712,
+   "median_prematch_contracts": 110.03500366210938
+  },
+  "ITF|variance high (median 1.41)": {
+   "n": 1261,
+   "share": 0.5919101927384214,
+   "se": 0.05933006919034536,
+   "ll_model": 0.5182734271771933,
+   "ll_kalshi": 0.54309078172059,
+   "mean_abs_gap": 0.16190214522013424,
+   "median_prematch_contracts": 71.47000122070312
+  },
+  "ITF|every player has a doubles match on record": {
+   "n": 2805,
+   "share": 0.39213730890526893,
+   "se": 0.05064642155539202,
+   "ll_model": 0.5750970775600862,
+   "ll_kalshi": 0.5629290026680644,
+   "mean_abs_gap": 0.12796362383226514,
+   "median_prematch_contracts": 114.08999633789062
+  },
+  "ITF|a player with no doubles match on record": {
+   "n": 977,
+   "share": 0.6660856403543395,
+   "se": 0.06570992017072286,
+   "ll_model": 0.4724364363521225,
+   "ll_kalshi": 0.5197606675523193,
+   "mean_abs_gap": 0.1585985446671059,
+   "median_prematch_contracts": 64.16999816894531
+  },
+  "ITF|with favourite-longshot control": {
+   "n": 3782,
+   "share": 0.5972168321589669,
+   "se": 0.041674880636015356,
+   "flb_coef": 0.2111574934854004,
+   "flb_se": 0.023238397623282774
+  },
+  "ITF|blend fitted Jul-Sep, scored Oct-Dec": {
+   "w_price": 0.6208007141147537,
+   "w_model": 0.7082678704096521,
+   "n_test": 2053,
+   "ll_blend": 0.511420100469758,
+   "ll_kalshi": 0.538116643933377,
+   "ll_model": 0.5377368782242251
+  },
+  "Challenger": {
+   "n": 801,
+   "share": 0.17838724107815085,
+   "se": 0.07604990349186,
+   "ll_model": 0.639104835430218,
+   "ll_kalshi": 0.5723228407988834,
+   "mean_abs_gap": 0.16406407558143338,
+   "median_prematch_contracts": 43.959999084472656
+  },
+  "Tour": {
+   "n": 933,
+   "share": -0.01322207411113163,
+   "se": 0.07095507945456028,
+   "ll_model": 0.7336233623432223,
+   "ll_kalshi": 0.6175336380412308,
+   "mean_abs_gap": 0.16685433614786715,
+   "median_prematch_contracts": 780.5800170898438
+  }
+ },
+ "threshold_curves": {
+  "ITF|maker|thr0.00": {
+   "bets": 3895,
+   "staked": 174536.25,
+   "roi": 0.11998207520550105,
+   "roi_ci95": [
+    0.06278432927664353,
+    0.1793604831457603
+   ],
+   "roi_equal_weight": 0.7233909567427008,
+   "mean_model_edge": 0.16125600069716664,
+   "median_contracts_available": 30.0
+  },
+  "ITF|maker|thr0.02": {
+   "bets": 3582,
+   "staked": 150168.578125,
+   "roi": 0.15475916526910813,
+   "roi_ci95": [
+    0.0935146939754209,
+    0.2164850369664491
+   ],
+   "roi_equal_weight": 0.8328320693395995,
+   "mean_model_edge": 0.1795827870393744,
+   "median_contracts_available": 28.105003356933594
+  },
+  "ITF|maker|thr0.04": {
+   "bets": 3258,
+   "staked": 130038.171875,
+   "roi": 0.18659816935326803,
+   "roi_ci95": [
+    0.11591326221670374,
+    0.25822876168615083
+   ],
+   "roi_equal_weight": 0.9505453528376888,
+   "mean_model_edge": 0.19984995533982827,
+   "median_contracts_available": 27.0
+  },
+  "ITF|maker|thr0.06": {
+   "bets": 3000,
+   "staked": 112007.140625,
+   "roi": 0.21671431081810447,
+   "roi_ci95": [
+    0.13916877396206734,
+    0.2993888866059451
+   ],
+   "roi_equal_weight": 1.0724848143530834,
+   "mean_model_edge": 0.21850290055087263,
+   "median_contracts_available": 25.990001678466797
+  },
+  "ITF|maker|thr0.08": {
+   "bets": 2729,
+   "staked": 95088.390625,
+   "roi": 0.2511929769453992,
+   "roi_ci95": [
+    0.1613697416600797,
+    0.3412760041142775
+   ],
+   "roi_equal_weight": 1.177940315366366,
+   "mean_model_edge": 0.23894713895090247,
+   "median_contracts_available": 24.110008239746094
+  },
+  "ITF|maker|thr0.10": {
+   "bets": 2503,
+   "staked": 81203.84375,
+   "roi": 0.3019240959644205,
+   "roi_ci95": [
+    0.20267960068127786,
+    0.4073894124262506
+   ],
+   "roi_equal_weight": 1.3257332384354106,
+   "mean_model_edge": 0.2581151463175915,
+   "median_contracts_available": 22.0
+  },
+  "ITF|maker|thr0.15": {
+   "bets": 2011,
+   "staked": 54617.625,
+   "roi": 0.46547964919517265,
+   "roi_ci95": [
+    0.3287067164302936,
+    0.5939436967490175
+   ],
+   "roi_equal_weight": 1.6313904790780434,
+   "mean_model_edge": 0.3052969971490203,
+   "median_contracts_available": 18.0
+  },
+  "ITF|taker|thr0.00": {
+   "bets": 2908,
+   "staked": 162562.5625,
+   "roi": 0.1185876259309684,
+   "roi_ci95": [
+    0.06134302726463294,
+    0.1740096486901318
+   ],
+   "roi_equal_weight": 0.08979814200435986,
+   "mean_model_edge": 0.11761620924758924,
+   "median_contracts_available": 62.0
+  },
+  "ITF|taker|thr0.02": {
+   "bets": 2589,
+   "staked": 144520.25,
+   "roi": 0.13622080671827566,
+   "roi_ci95": [
+    0.07543490239363183,
+    0.19552947547048574
+   ],
+   "roi_equal_weight": 0.12781887956976107,
+   "mean_model_edge": 0.13603541158348742,
+   "median_contracts_available": 63.380001068115234
+  },
+  "ITF|taker|thr0.04": {
+   "bets": 2285,
+   "staked": 127470.078125,
+   "roi": 0.15549665940812443,
+   "roi_ci95": [
+    0.08934248400227986,
+    0.2261893710239578
+   ],
+   "roi_equal_weight": 0.17959352101820952,
+   "mean_model_edge": 0.15535167334505304,
+   "median_contracts_available": 61.0
+  },
+  "ITF|taker|thr0.06": {
+   "bets": 2030,
+   "staked": 112534.0625,
+   "roi": 0.16442538615184,
+   "roi_ci95": [
+    0.09125486664245422,
+    0.24163816853742692
+   ],
+   "roi_equal_weight": 0.2243737727573793,
+   "mean_model_edge": 0.17373745001469088,
+   "median_contracts_available": 58.67499923706055
+  },
+  "ITF|taker|thr0.08": {
+   "bets": 1794,
+   "staked": 98691.171875,
+   "roi": 0.18847981718723975,
+   "roi_ci95": [
+    0.1102627361453739,
+    0.2653562901320565
+   ],
+   "roi_equal_weight": 0.2993852336767142,
+   "mean_model_edge": 0.19410030836933698,
+   "median_contracts_available": 55.970001220703125
+  },
+  "ITF|taker|thr0.10": {
+   "bets": 1584,
+   "staked": 88109.0234375,
+   "roi": 0.2038863306514198,
+   "roi_ci95": [
+    0.12572778905691961,
+    0.28576287015839985
+   ],
+   "roi_equal_weight": 0.3710679151299899,
+   "mean_model_edge": 0.21379595058050613,
+   "median_contracts_available": 59.040000915527344
+  },
+  "ITF|taker|thr0.15": {
+   "bets": 1154,
+   "staked": 62544.2890625,
+   "roi": 0.30033228448227695,
+   "roi_ci95": [
+    0.1984910145903828,
+    0.4060334718476583
+   ],
+   "roi_equal_weight": 0.5419069769746849,
+   "mean_model_edge": 0.2643857080469064,
+   "median_contracts_available": 66.01499938964844
+  },
+  "Challenger|maker|thr0.00": {
+   "bets": 841,
+   "staked": 25638.21875,
+   "roi": 0.1623638401662606,
+   "roi_ci95": [
+    0.008212297505641385,
+    0.3132975131029905
+   ],
+   "roi_equal_weight": 0.5052956545913447,
+   "mean_model_edge": 0.17431590688614462,
+   "median_contracts_available": 24.419998168945312
+  },
+  "Challenger|maker|thr0.02": {
+   "bets": 793,
+   "staked": 23054.1015625,
+   "roi": 0.2078406304354845,
+   "roi_ci95": [
+    0.05861889042362446,
+    0.36475387930374803
+   ],
+   "roi_equal_weight": 0.5565066290764872,
+   "mean_model_edge": 0.18749905212870271,
+   "median_contracts_available": 22.649999618530273
+  },
+  "Challenger|maker|thr0.04": {
+   "bets": 730,
+   "staked": 20245.93359375,
+   "roi": 0.23114451276990797,
+   "roi_ci95": [
+    0.07356465233571101,
+    0.41415392954033
+   ],
+   "roi_equal_weight": 0.5975553867365099,
+   "mean_model_edge": 0.20399270177748788,
+   "median_contracts_available": 19.799999237060547
+  },
+  "Challenger|maker|thr0.06": {
+   "bets": 675,
+   "staked": 18011.279296875,
+   "roi": 0.19702885085670263,
+   "roi_ci95": [
+    0.024944803243634215,
+    0.3714458631215335
+   ],
+   "roi_equal_weight": 0.6646256829258603,
+   "mean_model_edge": 0.2204983162108795,
+   "median_contracts_available": 19.149999618530273
+  },
+  "Challenger|maker|thr0.08": {
+   "bets": 609,
+   "staked": 16353.69140625,
+   "roi": 0.17311373030421198,
+   "roi_ci95": [
+    -0.020876166961239267,
+    0.3418644117168847
+   ],
+   "roi_equal_weight": 0.6503670245465332,
+   "mean_model_edge": 0.23986444768895873,
+   "median_contracts_available": 17.270000457763672
+  },
+  "Challenger|maker|thr0.10": {
+   "bets": 551,
+   "staked": 14172.498046875,
+   "roi": 0.17080638580271365,
+   "roi_ci95": [
+    -0.03272682564870934,
+    0.37731969974993695
+   ],
+   "roi_equal_weight": 0.6901890620980845,
+   "mean_model_edge": 0.25914811081688777,
+   "median_contracts_available": 17.270000457763672
+  },
+  "Challenger|maker|thr0.15": {
+   "bets": 446,
+   "staked": 10729.3037109375,
+   "roi": 0.23735433131613742,
+   "roi_ci95": [
+    -0.011293517811631095,
+    0.4873887586081233
+   ],
+   "roi_equal_weight": 0.8914570500596187,
+   "mean_model_edge": 0.30235638648043833,
+   "median_contracts_available": 16.31999969482422
+  },
+  "Challenger|taker|thr0.00": {
+   "bets": 527,
+   "staked": 20588.224609375,
+   "roi": 0.011441236184596564,
+   "roi_ci95": [
+    -0.13724243869536593,
+    0.14851978449012176
+   ],
+   "roi_equal_weight": -0.008785226722956013,
+   "mean_model_edge": 0.12762091449690435,
+   "median_contracts_available": 20.969999313354492
+  },
+  "Challenger|taker|thr0.02": {
+   "bets": 477,
+   "staked": 17728.76171875,
+   "roi": 0.03081755520850932,
+   "roi_ci95": [
+    -0.13312561611783705,
+    0.19053316892746683
+   ],
+   "roi_equal_weight": -0.006889143422431559,
+   "mean_model_edge": 0.14318226350527652,
+   "median_contracts_available": 22.0
+  },
+  "Challenger|taker|thr0.04": {
+   "bets": 417,
+   "staked": 15553.3330078125,
+   "roi": 0.031647022569674055,
+   "roi_ci95": [
+    -0.14572087656221833,
+    0.2105048409429689
+   ],
+   "roi_equal_weight": -0.010145747566472582,
+   "mean_model_edge": 0.1623174839950823,
+   "median_contracts_available": 24.0
+  },
+  "Challenger|taker|thr0.06": {
+   "bets": 372,
+   "staked": 13565.259765625,
+   "roi": 0.029069911388420792,
+   "roi_ci95": [
+    -0.16662333398730655,
+    0.2064837446759945
+   ],
+   "roi_equal_weight": -0.023623119623372393,
+   "mean_model_edge": 0.18017731425488268,
+   "median_contracts_available": 22.09000015258789
+  },
+  "Challenger|taker|thr0.08": {
+   "bets": 339,
+   "staked": 11954.9375,
+   "roi": 0.058113384402846004,
+   "roi_ci95": [
+    -0.14481061881510174,
+    0.2633181616526855
+   ],
+   "roi_equal_weight": 0.005616002799988097,
+   "mean_model_edge": 0.19572968198144577,
+   "median_contracts_available": 22.139999389648438
+  },
+  "Challenger|taker|thr0.10": {
+   "bets": 298,
+   "staked": 9837.7919921875,
+   "roi": 0.05391230153339266,
+   "roi_ci95": [
+    -0.17851787107978634,
+    0.30010657545591113
+   ],
+   "roi_equal_weight": 0.033078279714809915,
+   "mean_model_edge": 0.21460060233573605,
+   "median_contracts_available": 21.274999618530273
+  },
+  "Challenger|taker|thr0.15": {
+   "bets": 211,
+   "staked": 7006.97314453125,
+   "roi": 0.11005567739436016,
+   "roi_ci95": [
+    -0.19894925855537005,
+    0.42162340881755606
+   ],
+   "roi_equal_weight": 0.13083503162041635,
+   "mean_model_edge": 0.26200676697459585,
+   "median_contracts_available": 18.0
+  },
+  "Tour|maker|thr0.00": {
+   "bets": 1188,
+   "staked": 96005.484375,
+   "roi": 0.032978702527586314,
+   "roi_ci95": [
+    -0.06322407602313634,
+    0.12610223577857096
+   ],
+   "roi_equal_weight": 0.5200452882809942,
+   "mean_model_edge": 0.17677441782453923,
+   "median_contracts_available": 169.57000732421875
+  },
+  "Tour|maker|thr0.02": {
+   "bets": 1134,
+   "staked": 87637.5625,
+   "roi": 0.02259920236366445,
+   "roi_ci95": [
+    -0.07272900358453924,
+    0.11833974235550795
+   ],
+   "roi_equal_weight": 0.5688428175240491,
+   "mean_model_edge": 0.18893959398374563,
+   "median_contracts_available": 152.43499755859375
+  },
+  "Tour|maker|thr0.04": {
+   "bets": 1075,
+   "staked": 80111.59375,
+   "roi": 0.020772649581778362,
+   "roi_ci95": [
+    -0.07805108878692436,
+    0.11709602003706422
+   ],
+   "roi_equal_weight": 0.5795505992343603,
+   "mean_model_edge": 0.2017379199421233,
+   "median_contracts_available": 148.8000030517578
+  },
+  "Tour|maker|thr0.06": {
+   "bets": 1014,
+   "staked": 72706.125,
+   "roi": 0.023619865621553597,
+   "roi_ci95": [
+    -0.08584670882292793,
+    0.1322890858015127
+   ],
+   "roi_equal_weight": 0.6271023911932264,
+   "mean_model_edge": 0.21518215853574676,
+   "median_contracts_available": 141.19000244140625
+  },
+  "Tour|maker|thr0.08": {
+   "bets": 945,
+   "staked": 64144.671875,
+   "roi": 0.026906033409905897,
+   "roi_ci95": [
+    -0.07956633537559751,
+    0.14050055198209738
+   ],
+   "roi_equal_weight": 0.6832237797905779,
+   "mean_model_edge": 0.23003615049318696,
+   "median_contracts_available": 127.83999633789062
+  },
+  "Tour|maker|thr0.10": {
+   "bets": 884,
+   "staked": 58242.859375,
+   "roi": 0.04079386834253917,
+   "roi_ci95": [
+    -0.07709214071979177,
+    0.17719217069400292
+   ],
+   "roi_equal_weight": 0.7292695184786042,
+   "mean_model_edge": 0.243984399820453,
+   "median_contracts_available": 120.63499450683594
+  },
+  "Tour|maker|thr0.15": {
+   "bets": 720,
+   "staked": 41616.53125,
+   "roi": 0.08287711724954243,
+   "roi_ci95": [
+    -0.06452742609056508,
+    0.2355451304860397
+   ],
+   "roi_equal_weight": 0.891583651009424,
+   "mean_model_edge": 0.2839177012476529,
+   "median_contracts_available": 111.70999908447266
+  },
+  "Tour|taker|thr0.00": {
+   "bets": 843,
+   "staked": 92677.3359375,
+   "roi": -0.08208529089705145,
+   "roi_ci95": [
+    -0.16639822731483667,
+    0.0025318702890355996
+   ],
+   "roi_equal_weight": -0.06999410195259322,
+   "mean_model_edge": 0.12772238886069034,
+   "median_contracts_available": 236.55999755859375
+  },
+  "Tour|taker|thr0.02": {
+   "bets": 786,
+   "staked": 83507.5,
+   "roi": -0.08949936810631702,
+   "roi_ci95": [
+    -0.1783840906507655,
+    0.00016201707294791394
+   ],
+   "roi_equal_weight": -0.08239897286357406,
+   "mean_model_edge": 0.14152637779534205,
+   "median_contracts_available": 232.7650146484375
+  },
+  "Tour|taker|thr0.04": {
+   "bets": 724,
+   "staked": 74802.765625,
+   "roi": -0.10087835135749636,
+   "roi_ci95": [
+    -0.19310530308727278,
+    -0.0054950770747937226
+   ],
+   "roi_equal_weight": -0.07757016257680231,
+   "mean_model_edge": 0.15516797671339172,
+   "median_contracts_available": 229.91500854492188
+  },
+  "Tour|taker|thr0.06": {
+   "bets": 654,
+   "staked": 65581.359375,
+   "roi": -0.0997372965367002,
+   "roi_ci95": [
+    -0.2048851925267292,
+    0.005727462599889397
+   ],
+   "roi_equal_weight": -0.094786842935542,
+   "mean_model_edge": 0.17104899930683523,
+   "median_contracts_available": 230.8350067138672
+  },
+  "Tour|taker|thr0.08": {
+   "bets": 597,
+   "staked": 56188.4765625,
+   "roi": -0.09883292943497356,
+   "roi_ci95": [
+    -0.21559948866783055,
+    0.019109165445494073
+   ],
+   "roi_equal_weight": -0.08492119109467536,
+   "mean_model_edge": 0.1853809100908759,
+   "median_contracts_available": 221.36000061035156
+  },
+  "Tour|taker|thr0.10": {
+   "bets": 538,
+   "staked": 49480.4921875,
+   "roi": -0.11203284649130443,
+   "roi_ci95": [
+    -0.22741883184496406,
+    0.0003562062731654405
+   ],
+   "roi_equal_weight": -0.06139160222827901,
+   "mean_model_edge": 0.20114076155643745,
+   "median_contracts_available": 219.41000366210938
+  },
+  "Tour|taker|thr0.15": {
+   "bets": 405,
+   "staked": 30910.578125,
+   "roi": -0.12098081450673503,
+   "roi_ci95": [
+    -0.2830547194498922,
+    0.04069544286251581
+   ],
+   "roi_equal_weight": -0.04596728117709481,
+   "mean_model_edge": 0.24311013384673508,
+   "median_contracts_available": 188.4499969482422
+  }
+ },
+ "baselines": {
+  "ITF|maker|all trades, no model": {
+   "bets": 5815,
+   "staked": 398534.9375,
+   "roi": -0.013001322632123042,
+   "roi_ci95": [
+    -0.04629403707497176,
+    0.0196250291664939
+   ],
+   "median_contracts_available": 54.36000061035156
+  },
+  "ITF|maker|model against by 6c+": {
+   "bets": 2323,
+   "staked": 187586.875,
+   "roi": -0.1453323290957921,
+   "roi_ci95": [
+    -0.19133147217164725,
+    -0.09440490638481616
+   ],
+   "median_contracts_available": 61.47999954223633
+  },
+  "ITF|maker|model against by 0-6c": {
+   "bets": 1804,
+   "staked": 86314.6328125,
+   "roi": -0.013125483263168659,
+   "roi_ci95": [
+    -0.07105111522311393,
+    0.04121428010894313
+   ],
+   "median_contracts_available": 29.0
+  },
+  "ITF|maker|model for by 0-6c": {
+   "bets": 1836,
+   "staked": 78748.765625,
+   "roi": -0.010583113099657523,
+   "roi_ci95": [
+    -0.07714128262114066,
+    0.05322767793391997
+   ],
+   "median_contracts_available": 27.049999237060547
+  },
+  "ITF|maker|model for by 6c+": {
+   "bets": 3000,
+   "staked": 112007.140625,
+   "roi": 0.21671431081810447,
+   "roi_ci95": [
+    0.1427711643456372,
+    0.2951141606492501
+   ],
+   "median_contracts_available": 25.990001678466797
+  },
+  "ITF|taker|all trades, no model": {
+   "bets": 5815,
+   "staked": 382717.375,
+   "roi": -0.013054503347059114,
+   "roi_ci95": [
+    -0.04812468099604465,
+    0.021040057115528882
+   ],
+   "median_contracts_available": 54.36000061035156
+  },
+  "ITF|taker|model against by 6c+": {
+   "bets": 3155,
+   "staked": 188807.28125,
+   "roi": -0.1510161474291497,
+   "roi_ci95": [
+    -0.19906188730636007,
+    -0.10441171939397717
+   ],
+   "median_contracts_available": 26.8700008392334
+  },
+  "ITF|taker|model against by 0-6c": {
+   "bets": 1884,
+   "staked": 74480.4453125,
+   "roi": -0.02236209587871962,
+   "roi_ci95": [
+    -0.08631979170942913,
+    0.04034984199553758
+   ],
+   "median_contracts_available": 27.049999237060547
+  },
+  "ITF|taker|model for by 0-6c": {
+   "bets": 1755,
+   "staked": 66560.4296875,
+   "roi": 0.05415512571761547,
+   "roi_ci95": [
+    -0.023395509495643427,
+    0.1297552396745212
+   ],
+   "median_contracts_available": 29.049999237060547
+  },
+  "ITF|taker|model for by 6c+": {
+   "bets": 2143,
+   "staked": 117170.640625,
+   "roi": 0.1847966791733863,
+   "roi_ci95": [
+    0.10980280859224928,
+    0.2573711842292388
+   ],
+   "median_contracts_available": 62.0
+  },
+  "Challenger|maker|all trades, no model": {
+   "bets": 1253,
+   "staked": 47128.9296875,
+   "roi": 0.047920691783274,
+   "roi_ci95": [
+    -0.048238268459081274,
+    0.14632229536419109
+   ],
+   "median_contracts_available": 26.6299991607666
+  },
+  "Challenger|maker|model against by 6c+": {
+   "bets": 428,
+   "staked": 20236.0390625,
+   "roi": -0.06865759185801826,
+   "roi_ci95": [
+    -0.2065877623051172,
+    0.0807281845527313
+   ],
+   "median_contracts_available": 24.479999542236328
+  },
+  "Challenger|maker|model against by 0-6c": {
+   "bets": 290,
+   "staked": 7751.052734375,
+   "roi": -0.005661486133793038,
+   "roi_ci95": [
+    -0.21978807795569597,
+    0.22557976954046446
+   ],
+   "median_contracts_available": 14.024999618530273
+  },
+  "Challenger|maker|model for by 0-6c": {
+   "bets": 320,
+   "staked": 10356.6875,
+   "roi": 0.07404515891087647,
+   "roi_ci95": [
+    -0.12383652412232721,
+    0.3142159187587335
+   ],
+   "median_contracts_available": 26.325000762939453
+  },
+  "Challenger|maker|model for by 6c+": {
+   "bets": 675,
+   "staked": 18011.279296875,
+   "roi": 0.19702885085670263,
+   "roi_ci95": [
+    0.03434654705850419,
+    0.36456923180300477
+   ],
+   "median_contracts_available": 19.149999618530273
+  },
+  "Challenger|taker|all trades, no model": {
+   "bets": 1253,
+   "staked": 61696.62890625,
+   "roi": -0.0605673040941536,
+   "roi_ci95": [
+    -0.13595486819051555,
+    0.012642154374806825
+   ],
+   "median_contracts_available": 26.6299991607666
+  },
+  "Challenger|taker|model against by 6c+": {
+   "bets": 710,
+   "staked": 35584.19140625,
+   "roi": -0.1355163424825494,
+   "roi_ci95": [
+    -0.2366280995075584,
+    -0.04361202668486031
+   ],
+   "median_contracts_available": 19.505001068115234
+  },
+  "Challenger|taker|model against by 0-6c": {
+   "bets": 314,
+   "staked": 12425.3310546875,
+   "roi": -0.02909067196380099,
+   "roi_ci95": [
+    -0.19513511154496618,
+    0.13374408961006334
+   ],
+   "median_contracts_available": 24.040000915527344
+  },
+  "Challenger|taker|model for by 0-6c": {
+   "bets": 283,
+   "staked": 9903.716796875,
+   "roi": -0.029591515360614093,
+   "roi_ci95": [
+    -0.22174652390387606,
+    0.14481477958061484
+   ],
+   "median_contracts_available": 13.350000381469727
+  },
+  "Challenger|taker|model for by 6c+": {
+   "bets": 388,
+   "staked": 14312.48046875,
+   "roi": 0.03650938085630058,
+   "roi_ci95": [
+    -0.14639045489091965,
+    0.22671509354722877
+   ],
+   "median_contracts_available": 24.809999465942383
+  },
+  "Tour|maker|all trades, no model": {
+   "bets": 1750,
+   "staked": 192690.9375,
+   "roi": 0.02326508620733111,
+   "roi_ci95": [
+    -0.03674596094582292,
+    0.08819402021907896
+   ],
+   "median_contracts_available": 291.14501953125
+  },
+  "Tour|maker|model against by 6c+": {
+   "bets": 741,
+   "staked": 92625.875,
+   "roi": 0.039715237143581036,
+   "roi_ci95": [
+    -0.0413118357343482,
+    0.11691682349055421
+   ],
+   "median_contracts_available": 226.0500030517578
+  },
+  "Tour|maker|model against by 0-6c": {
+   "bets": 459,
+   "staked": 35804.0390625,
+   "roi": -0.0180465829128246,
+   "roi_ci95": [
+    -0.14476137511878887,
+    0.09517818494679173
+   ],
+   "median_contracts_available": 115.08999633789062
+  },
+  "Tour|maker|model for by 0-6c": {
+   "bets": 465,
+   "staked": 37133.19921875,
+   "roi": 0.07296708056153638,
+   "roi_ci95": [
+    -0.05111791605441419,
+    0.1842798589748321
+   ],
+   "median_contracts_available": 119.36000061035156
+  },
+  "Tour|maker|model for by 6c+": {
+   "bets": 1014,
+   "staked": 72706.125,
+   "roi": 0.023619865621553597,
+   "roi_ci95": [
+    -0.07785146587276995,
+    0.1305503554781103
+   ],
+   "median_contracts_available": 141.19000244140625
+  },
+  "Tour|taker|all trades, no model": {
+   "bets": 1750,
+   "staked": 234285.1875,
+   "roi": -0.044776472098783014,
+   "roi_ci95": [
+    -0.09408459630441846,
+    0.0003954580110594509
+   ],
+   "median_contracts_available": 291.14501953125
+  },
+  "Tour|taker|model against by 6c+": {
+   "bets": 1055,
+   "staked": 130963.21875,
+   "roi": -0.03369729248762381,
+   "roi_ci95": [
+    -0.09026529069356103,
+    0.028596056744161092
+   ],
+   "median_contracts_available": 152.6699981689453
+  },
+  "Tour|taker|model against by 0-6c": {
+   "bets": 458,
+   "staked": 42948.3671875,
+   "roi": -0.08801484259021528,
+   "roi_ci95": [
+    -0.1968414041055562,
+    0.016736235800634627
+   ],
+   "median_contracts_available": 122.68000030517578
+  },
+  "Tour|taker|model for by 0-6c": {
+   "bets": 455,
+   "staked": 41318.75,
+   "roi": -0.01983875659618749,
+   "roi_ci95": [
+    -0.13064605065435905,
+    0.0838080847877875
+   ],
+   "median_contracts_available": 114.44999694824219
+  },
+  "Tour|taker|model for by 6c+": {
+   "bets": 681,
+   "staked": 68278.109375,
+   "roi": -0.07555074340824595,
+   "roi_ci95": [
+    -0.17543057151143912,
+    0.03468276248906511
+   ],
+   "median_contracts_available": 246.59999084472656
+  }
+ },
+ "sensitivity_itf_thr0.06": {
+  "ITF|maker|base": {
+   "bets": 3000,
+   "staked": 112007.140625,
+   "roi": 0.21671431081810447,
+   "roi_ci95": [
+    0.138801474069117,
+    0.29699098684815006
+   ],
+   "median_contracts_available": 25.990001678466797
+  },
+  "ITF|taker|base": {
+   "bets": 2030,
+   "staked": 112534.0625,
+   "roi": 0.16442538615184,
+   "roi_ci95": [
+    0.0955784571286003,
+    0.2344177486096881
+   ],
+   "median_contracts_available": 58.67499923706055
+  },
+  "ITF|maker|at least 4 h before the close": {
+   "bets": 2241,
+   "staked": 74928.96875,
+   "roi": 0.23546918016655333,
+   "roi_ci95": [
+    0.14744862887935792,
+    0.3290317160667694
+   ],
+   "median_contracts_available": 20.100000381469727
+  },
+  "ITF|taker|at least 4 h before the close": {
+   "bets": 1534,
+   "staked": 78044.6640625,
+   "roi": 0.1428641645941821,
+   "roi_ci95": [
+    0.05796710387544995,
+    0.22867696452889902
+   ],
+   "median_contracts_available": 50.0
+  },
+  "ITF|maker|at least 6 h before the close": {
+   "bets": 1710,
+   "staked": 55899.5703125,
+   "roi": 0.2633881969103215,
+   "roi_ci95": [
+    0.15184804715378275,
+    0.36750920586886776
+   ],
+   "median_contracts_available": 17.334999084472656
+  },
+  "ITF|taker|at least 6 h before the close": {
+   "bets": 1177,
+   "staked": 56094.4140625,
+   "roi": 0.12479152479608825,
+   "roi_ci95": [
+    0.018380703068373725,
+    0.22771302844407787
+   ],
+   "median_contracts_available": 43.38999938964844
+  },
+  "ITF|maker|within 6 h of listing": {
+   "bets": 691,
+   "staked": 16155.974609375,
+   "roi": 0.16058985949597399,
+   "roi_ci95": [
+    -0.0008716636792064726,
+    0.33873924104849307
+   ],
+   "median_contracts_available": 11.0
+  },
+  "ITF|taker|within 6 h of listing": {
+   "bets": 458,
+   "staked": 17299.93359375,
+   "roi": 0.10153543001974803,
+   "roi_ci95": [
+    -0.05914645239429061,
+    0.2675429975347567
+   ],
+   "median_contracts_available": 24.44499969482422
+  },
+  "ITF|maker|trades on the day of the match only": {
+   "bets": 2462,
+   "staked": 79110.640625,
+   "roi": 0.17438316373248736,
+   "roi_ci95": [
+    0.09292232518330736,
+    0.2617950822151993
+   ],
+   "median_contracts_available": 21.005001068115234
+  },
+  "ITF|taker|trades on the day of the match only": {
+   "bets": 1637,
+   "staked": 81211.90625,
+   "roi": 0.1447346035247421,
+   "roi_ci95": [
+    0.06353244629116934,
+    0.21698659799873643
+   ],
+   "median_contracts_available": 51.30999755859375
+  },
+  "ITF|maker|trades on the day before only": {
+   "bets": 1031,
+   "staked": 37868.6484375,
+   "roi": 0.3292824329359296,
+   "roi_ci95": [
+    0.18289097109119518,
+    0.48551492296476384
+   ],
+   "median_contracts_available": 25.229999542236328
+  },
+  "ITF|taker|trades on the day before only": {
+   "bets": 647,
+   "staked": 35408.4609375,
+   "roi": 0.19624263510928233,
+   "roi_ci95": [
+    0.06272410681977972,
+    0.3380707137749091
+   ],
+   "median_contracts_available": 48.0
+  },
+  "ITF|maker|bars with takers on one side only": {
+   "bets": 2925,
+   "staked": 104447.203125,
+   "roi": 0.20765194905447956,
+   "roi_ci95": [
+    0.12889972598966762,
+    0.28797156175516037
+   ],
+   "median_contracts_available": 24.0
+  },
+  "ITF|taker|bars with takers on one side only": {
+   "bets": 1927,
+   "staked": 100889.515625,
+   "roi": 0.12318945810113084,
+   "roi_ci95": [
+    0.05297954879156414,
+    0.20172256297700952
+   ],
+   "median_contracts_available": 55.0
+  },
+  "ITF|maker|men": {
+   "bets": 1572,
+   "staked": 59629.54296875,
+   "roi": 0.2734814987866659,
+   "roi_ci95": [
+    0.17254660684657558,
+    0.3755170649287629
+   ],
+   "median_contracts_available": 25.854999542236328
+  },
+  "ITF|taker|men": {
+   "bets": 1026,
+   "staked": 57412.29296875,
+   "roi": 0.18606862791254125,
+   "roi_ci95": [
+    0.0782852429374771,
+    0.2918984994104793
+   ],
+   "median_contracts_available": 60.5
+  },
+  "ITF|maker|women": {
+   "bets": 1428,
+   "staked": 52376.0859375,
+   "roi": 0.15212066304609287,
+   "roi_ci95": [
+    0.03693234048537761,
+    0.2685693561647083
+   ],
+   "median_contracts_available": 25.990001678466797
+  },
+  "ITF|taker|women": {
+   "bets": 1004,
+   "staked": 55119.90625,
+   "roi": 0.1419214117497484,
+   "roi_ci95": [
+    0.04675738267023284,
+    0.24556297051855713
+   ],
+   "median_contracts_available": 55.400001525878906
+  },
+  "ITF|maker|all four players have a singles record": {
+   "bets": 2401,
+   "staked": 92263.171875,
+   "roi": 0.21584444863732696,
+   "roi_ci95": [
+    0.12703940539239703,
+    0.3024565494822768
+   ],
+   "median_contracts_available": 25.98000717163086
+  },
+  "ITF|taker|all four players have a singles record": {
+   "bets": 1614,
+   "staked": 91152.890625,
+   "roi": 0.13456073995900789,
+   "roi_ci95": [
+    0.05755169161871268,
+    0.2142218789916327
+   ],
+   "median_contracts_available": 57.0
+  },
+  "ITF|maker|a player without a singles record": {
+   "bets": 600,
+   "staked": 19738.59375,
+   "roi": 0.2211118119784713,
+   "roi_ci95": [
+    0.05152961574618442,
+    0.39043261038584826
+   ],
+   "median_contracts_available": 25.80500030517578
+  },
+  "ITF|taker|a player without a singles record": {
+   "bets": 417,
+   "staked": 21379.76953125,
+   "roi": 0.2918301543436124,
+   "roi_ci95": [
+    0.13523470903237786,
+    0.45679906848175206
+   ],
+   "median_contracts_available": 64.02000427246094
+  },
+  "ITF|maker|Jul-Sep (parameters were tuned on these months)": {
+   "bets": 1412,
+   "staked": 50878.3515625,
+   "roi": 0.3013068179726252,
+   "roi_ci95": [
+    0.1883302867578725,
+    0.42565298524598927
+   ],
+   "median_contracts_available": 30.360000610351562
+  },
+  "ITF|taker|Jul-Sep (parameters were tuned on these months)": {
+   "bets": 965,
+   "staked": 43935.65625,
+   "roi": 0.15625065567044819,
+   "roi_ci95": [
+    0.03250098432379693,
+    0.2681371441592744
+   ],
+   "median_contracts_available": 43.08000183105469
+  },
+  "ITF|maker|Oct-Dec (not used for tuning)": {
+   "bets": 1588,
+   "staked": 61125.6015625,
+   "roi": 0.1463663928316623,
+   "roi_ci95": [
+    0.0383842787759491,
+    0.25081746227146284
+   ],
+   "median_contracts_available": 18.885000228881836
+  },
+  "ITF|taker|Oct-Dec (not used for tuning)": {
+   "bets": 1065,
+   "staked": 68598.1171875,
+   "roi": 0.16966609286812948,
+   "roi_ci95": [
+    0.07612250731591459,
+    0.2636930240592009
+   ],
+   "median_contracts_available": 75.45999908447266
+  },
+  "ITF|maker|variance below median": {
+   "bets": 1452,
+   "staked": 62003.140625,
+   "roi": 0.18914041917626745,
+   "roi_ci95": [
+    0.08637313587663199,
+    0.29100191955584565
+   ],
+   "median_contracts_available": 28.299999237060547
+  },
+  "ITF|taker|variance below median": {
+   "bets": 963,
+   "staked": 54268.171875,
+   "roi": 0.09986329784382365,
+   "roi_ci95": [
+    -0.011510459154064423,
+    0.20415552388863217
+   ],
+   "median_contracts_available": 62.0
+  },
+  "ITF|maker|variance above median": {
+   "bets": 1563,
+   "staked": 50132.8671875,
+   "roi": 0.2498320153260991,
+   "roi_ci95": [
+    0.12996347554790647,
+    0.37049705772854546
+   ],
+   "median_contracts_available": 23.0
+  },
+  "ITF|taker|variance above median": {
+   "bets": 1073,
+   "staked": 58355.7265625,
+   "roi": 0.22267256460765353,
+   "roi_ci95": [
+    0.11806219195100445,
+    0.3162231342278388
+   ],
+   "median_contracts_available": 53.20000076293945
+  },
+  "ITF|maker|2 to 2.5 h before the close (not in the headline)": {
+   "bets": 1222,
+   "staked": 31942.15234375,
+   "roi": 0.16990641512528692,
+   "roi_ci95": [
+    0.031417099680403855,
+    0.3105162182958629
+   ],
+   "median_contracts_available": 14.454999923706055,
+   "roi_all_trades": -0.02383576050761057
+  },
+  "ITF|taker|2 to 2.5 h before the close (not in the headline)": {
+   "bets": 769,
+   "staked": 34051.921875,
+   "roi": 0.13488432749031543,
+   "roi_ci95": [
+    0.00873615376777051,
+    0.27373215732632733
+   ],
+   "median_contracts_available": 45.0,
+   "roi_all_trades": -0.001906507464320892
+  },
+  "ITF|maker|1.5 to 2 h before the close (some in play)": {
+   "bets": 2224,
+   "staked": 97291.859375,
+   "roi": 0.24911811454952093,
+   "roi_ci95": [
+    0.16319317473524114,
+    0.3354877266433511
+   ],
+   "median_contracts_available": 38.849998474121094,
+   "roi_all_trades": -0.005349041838035836
+  },
+  "ITF|taker|1.5 to 2 h before the close (some in play)": {
+   "bets": 1539,
+   "staked": 81434.59375,
+   "roi": 0.2272744566862965,
+   "roi_ci95": [
+    0.12581810494840692,
+    0.32141377564238
+   ],
+   "median_contracts_available": 57.87999725341797,
+   "roi_all_trades": -0.021882164823059387
+  },
+  "ITF|maker|1 to 1.5 h before the close (many in play)": {
+   "bets": 5919,
+   "staked": 384370.5,
+   "roi": 0.18855844178094283,
+   "roi_ci95": [
+    0.14472096728285827,
+    0.23589467257285693
+   ],
+   "median_contracts_available": 135.47000122070312,
+   "roi_all_trades": 0.002189741533450564
+  },
+  "ITF|taker|1 to 1.5 h before the close (many in play)": {
+   "bets": 4309,
+   "staked": 316199.5,
+   "roi": 0.15404453196673654,
+   "roi_ci95": [
+    0.10582023409582969,
+    0.20497519918974832
+   ],
+   "median_contracts_available": 163.36000061035156,
+   "roi_all_trades": -0.0280718148665582
+  },
+  "ITF|maker|whole period, interval clustered by day": {
+   "days": 146,
+   "roi": 0.21671431081810447,
+   "roi_ci95": [
+    0.1401656664037283,
+    0.29052434634504026
+   ]
+  },
+  "ITF|taker|whole period, interval clustered by day": {
+   "days": 143,
+   "roi": 0.16442539756681418,
+   "roi_ci95": [
+    0.08747935006442971,
+    0.23919764434168034
+   ]
+  },
+  "ITF|maker|Oct-Dec, interval clustered by day": {
+   "days": 71,
+   "roi": 0.1463663741244878,
+   "roi_ci95": [
+    0.04528184823000993,
+    0.24620768629889392
+   ]
+  },
+  "ITF|taker|Oct-Dec, interval clustered by day": {
+   "days": 71,
+   "roi": 0.16966611219105776,
+   "roi_ci95": [
+    0.08081123787204342,
+    0.26688380487075947
+   ]
+  },
+  "ITF|maker|price 0.01 worse than print": {
+   "bets": 2865,
+   "staked": 105688.953125,
+   "roi": 0.20113688336960092,
+   "roi_ci95": [
+    0.12301922467774769,
+    0.2841117839437068
+   ],
+   "median_contracts_available": 24.5
+  },
+  "ITF|maker|price 0.02 worse than print": {
+   "bets": 2729,
+   "staked": 100194.046875,
+   "roi": 0.18743510504036734,
+   "roi_ci95": [
+    0.11207337512841159,
+    0.26627754682424215
+   ],
+   "median_contracts_available": 24.110008239746094
+  },
+  "ITF|maker|price 0.03 worse than print": {
+   "bets": 2609,
+   "staked": 94355.75,
+   "roi": 0.17932285173150608,
+   "roi_ci95": [
+    0.09892423185197834,
+    0.26899483470936125
+   ],
+   "median_contracts_available": 22.350000381469727
+  },
+  "ITF|taker|slippage 0.00": {
+   "bets": 2143,
+   "staked": 117170.640625,
+   "roi": 0.1847966791733863,
+   "roi_ci95": [
+    0.11742755460485138,
+    0.26120619872700584
+   ],
+   "median_contracts_available": 62.0
+  },
+  "ITF|taker|slippage 0.02": {
+   "bets": 1908,
+   "staked": 107715.296875,
+   "roi": 0.15067644555091203,
+   "roi_ci95": [
+    0.07938220794541351,
+    0.22627656704993368
+   ],
+   "median_contracts_available": 58.66999816894531
+  },
+  "ITF|taker|slippage 0.03": {
+   "bets": 1794,
+   "staked": 103547.078125,
+   "roi": 0.13274523447152592,
+   "roi_ci95": [
+    0.05714330810828871,
+    0.20968808237321587
+   ],
+   "median_contracts_available": 55.970001220703125
+  },
+  "ITF|maker|plain probability (no uncertainty discount)": {
+   "bets": 2982,
+   "staked": 130815.2578125,
+   "roi": 0.19569914112235628,
+   "roi_ci95": [
+    0.12796195963733983,
+    0.2647408084240143
+   ],
+   "median_contracts_available": 28.03499984741211
+  },
+  "ITF|taker|plain probability (no uncertainty discount)": {
+   "bets": 2063,
+   "staked": 124584.96875,
+   "roi": 0.1710970148091922,
+   "roi_ci95": [
+    0.10074654183586605,
+    0.23605713912945567
+   ],
+   "median_contracts_available": 55.0
+  },
+  "ITF|maker|month 2026-07": {
+   "bets": 421,
+   "staked": 12365.7177734375,
+   "roi": 0.45886805293110805,
+   "roi_ci95": [
+    0.18741254476835828,
+    0.7670539239454947
+   ],
+   "median_contracts_available": 30.0
+  },
+  "ITF|taker|month 2026-07": {
+   "bets": 203,
+   "staked": 8222.44921875,
+   "roi": 0.2004185355718168,
+   "roi_ci95": [
+    -0.10574980686190188,
+    0.5343294800787886
+   ],
+   "median_contracts_available": 25.0
+  },
+  "ITF|maker|month 2026-08": {
+   "bets": 375,
+   "staked": 12845.666015625,
+   "roi": 0.43586166661863546,
+   "roi_ci95": [
+    0.18425873246288543,
+    0.6980855514948772
+   ],
+   "median_contracts_available": 30.860000610351562
+  },
+  "ITF|taker|month 2026-08": {
+   "bets": 251,
+   "staked": 9848.3515625,
+   "roi": 0.20229865176397133,
+   "roi_ci95": [
+    -0.05745569525988444,
+    0.45651801013213755
+   ],
+   "median_contracts_available": 34.38999938964844
+  },
+  "ITF|maker|month 2026-09": {
+   "bets": 616,
+   "staked": 25664.87109375,
+   "roi": 0.15815113334371006,
+   "roi_ci95": [
+    0.02138993274330749,
+    0.2951560449990879
+   ],
+   "median_contracts_available": 30.53499984741211
+  },
+  "ITF|taker|month 2026-09": {
+   "bets": 511,
+   "staked": 25864.90625,
+   "roi": 0.12467414896760244,
+   "roi_ci95": [
+    -0.01449776429913008,
+    0.27075649684716113
+   ],
+   "median_contracts_available": 66.0999984741211
+  },
+  "ITF|maker|month 2026-10": {
+   "bets": 651,
+   "staked": 28000.623046875,
+   "roi": 0.11157387292754041,
+   "roi_ci95": [
+    -0.04896486640061939,
+    0.26830975929764456
+   ],
+   "median_contracts_available": 27.8799991607666
+  },
+  "ITF|taker|month 2026-10": {
+   "bets": 488,
+   "staked": 30998.646484375,
+   "roi": 0.07476044808535838,
+   "roi_ci95": [
+    -0.06795725456212023,
+    0.2196445188826598
+   ],
+   "median_contracts_available": 87.70999908447266
+  },
+  "ITF|maker|month 2026-11": {
+   "bets": 580,
+   "staked": 17349.328125,
+   "roi": 0.1507598896537103,
+   "roi_ci95": [
+    -0.04455344883339881,
+    0.35030069043747425
+   ],
+   "median_contracts_available": 13.09000015258789
+  },
+  "ITF|taker|month 2026-11": {
+   "bets": 351,
+   "staked": 22552.4140625,
+   "roi": 0.3407451919361329,
+   "roi_ci95": [
+    0.19808244588188506,
+    0.49123867252331693
+   ],
+   "median_contracts_available": 58.26000213623047
+  },
+  "ITF|maker|month 2026-12": {
+   "bets": 357,
+   "staked": 15774.7978515625,
+   "roi": 0.20335426430405995,
+   "roi_ci95": [
+    -0.01334981648434081,
+    0.4155047331921067
+   ],
+   "median_contracts_available": 22.510000228881836
+  },
+  "ITF|taker|month 2026-12": {
+   "bets": 226,
+   "staked": 15046.37890625,
+   "roi": 0.1088202997370487,
+   "roi_ci95": [
+    -0.1051155324256631,
+    0.312159372786454
+   ],
+   "median_contracts_available": 57.505001068115234
+  },
+  "ITF|maker|price paid 0.0-0.2": {
+   "bets": 1235,
+   "staked": 9243.7275390625,
+   "roi": 1.420601415297112,
+   "roi_ci95": [
+    0.9829567925933753,
+    1.9000377179932892
+   ],
+   "median_contracts_available": 12.0,
+   "roi_all_trades": 0.7051222412369648
+  },
+  "ITF|taker|price paid 0.0-0.2": {
+   "bets": 619,
+   "staked": 10136.0546875,
+   "roi": 0.4100595156030979,
+   "roi_ci95": [
+    0.05455578267643536,
+    0.8090584331326067
+   ],
+   "median_contracts_available": 39.54999923706055,
+   "roi_all_trades": 0.15548660397550085
+  },
+  "ITF|maker|price paid 0.2-0.4": {
+   "bets": 1313,
+   "staked": 28082.08203125,
+   "roi": 0.3685936416422321,
+   "roi_ci95": [
+    0.1952498292001208,
+    0.5436409504161325
+   ],
+   "median_contracts_available": 14.729999542236328,
+   "roi_all_trades": 0.020921465213235887
+  },
+  "ITF|taker|price paid 0.2-0.4": {
+   "bets": 846,
+   "staked": 31741.8125,
+   "roi": 0.13124851063618356,
+   "roi_ci95": [
+    -0.0170178338122268,
+    0.28869416981193763
+   ],
+   "median_contracts_available": 48.0,
+   "roi_all_trades": -0.015451798450772615
+  },
+  "ITF|maker|price paid 0.4-0.6": {
+   "bets": 972,
+   "staked": 45176.3359375,
+   "roi": 0.03160334401494165,
+   "roi_ci95": [
+    -0.08078682582479303,
+    0.1470031286211413
+   ],
+   "median_contracts_available": 27.170000076293945,
+   "roi_all_trades": -0.10674553518793022
+  },
+  "ITF|taker|price paid 0.4-0.6": {
+   "bets": 827,
+   "staked": 49677.87890625,
+   "roi": 0.19247599889441147,
+   "roi_ci95": [
+    0.08512522823736501,
+    0.29356061653967
+   ],
+   "median_contracts_available": 48.86000061035156,
+   "roi_all_trades": 0.07014870407313242
+  },
+  "ITF|maker|price paid 0.6-0.8": {
+   "bets": 554,
+   "staked": 36429.10546875,
+   "roi": 0.12952535294508347,
+   "roi_ci95": [
+    0.045433749627340266,
+    0.21295061360759884
+   ],
+   "median_contracts_available": 33.30999755859375,
+   "roi_all_trades": -0.020143386055081435
+  },
+  "ITF|taker|price paid 0.6-0.8": {
+   "bets": 452,
+   "staked": 33608.5859375,
+   "roi": 0.18870687046652002,
+   "roi_ci95": [
+    0.09938346896660005,
+    0.268181595670298
+   ],
+   "median_contracts_available": 30.079999923706055,
+   "roi_all_trades": -0.030054839153325293
+  },
+  "ITF|maker|price paid 0.8-1.0": {
+   "bets": 137,
+   "staked": 10073.169921875,
+   "roi": 0.07323417042462543,
+   "roi_ci95": [
+    -0.05699032822805894,
+    0.19217502679738288
+   ],
+   "median_contracts_available": 30.459999084472656,
+   "roi_all_trades": -0.026637743676066954
+  },
+  "ITF|taker|price paid 0.8-1.0": {
+   "bets": 124,
+   "staked": 6535.533203125,
+   "roi": 0.045894775522396326,
+   "roi_ci95": [
+    -0.1306847637359805,
+    0.16397355001749414
+   ],
+   "median_contracts_available": 20.895000457763672,
+   "roi_all_trades": -0.0979994885174681
+  }
+ }
+}

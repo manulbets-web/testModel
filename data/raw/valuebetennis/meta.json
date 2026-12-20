@@ -1,0 +1,97 @@
+{
+ "years": {
+  "2021": {
+   "rows": 63728,
+   "first": "2021-01-01",
+   "last": "2021-12-31",
+   "source": "https://www.valuebetennis.com/datasets/valuebetennis-matchs-2021.csv",
+   "categories": {
+    "ITF": 39757,
+    "Challenger": 15742,
+    "Main tour": 4349,
+    "Grand Chelem": 1912,
+    "Masters": 1467,
+    "": 355,
+    "Coupe Davis / BJK Cup": 146
+   }
+  },
+  "2022": {
+   "rows": 83381,
+   "first": "2022-01-01",
+   "last": "2022-12-31",
+   "source": "https://www.valuebetennis.com/datasets/valuebetennis-matchs-2022.csv",
+   "categories": {
+    "ITF": 48525,
+    "Challenger": 26305,
+    "Main tour": 4422,
+    "Grand Chelem": 1908,
+    "Masters": 1492,
+    "": 514,
+    "Coupe Davis / BJK Cup": 215
+   }
+  },
+  "2023": {
+   "rows": 89826,
+   "first": "2023-01-01",
+   "last": "2023-12-31",
+   "source": "https://www.valuebetennis.com/datasets/valuebetennis-matchs-2023.csv",
+   "categories": {
+    "ITF": 51550,
+    "Challenger": 29503,
+    "Main tour": 4183,
+    "Masters": 1915,
+    "Grand Chelem": 1894,
+    "": 508,
+    "Coupe Davis / BJK Cup": 273
+   }
+  },
+  "2024": {
+   "rows": 79910,
+   "first": "2024-01-01",
+   "last": "2024-12-31",
+   "source": "https://www.valuebetennis.com/datasets/valuebetennis-matchs-2024.csv",
+   "categories": {
+    "ITF": 47940,
+    "Challenger": 24744,
+    "Main tour": 3058,
+    "Grand Chelem": 1902,
+    "Masters": 1677,
+    "": 433,
+    "Coupe Davis / BJK Cup": 156
+   }
+  },
+  "2025": {
+   "rows": 80412,
+   "first": "2025-01-01",
+   "last": "2025-12-31",
+   "source": "https://www.valuebetennis.com/datasets/valuebetennis-matchs-2025.csv",
+   "categories": {
+    "ITF": 44309,
+    "Challenger": 27748,
+    "Main tour": 3573,
+    "Masters": 2226,
+    "Grand Chelem": 1911,
+    "": 446,
+    "Coupe Davis / BJK Cup": 199
+   }
+  },
+  "2026": {
+   "rows": 87253,
+   "first": "2026-01-01",
+   "last": "2026-12-17",
+   "source": "https://www.valuebetennis.com/datasets/valuebetennis-matchs-2026.csv",
+   "categories": {
+    "ITF": 50213,
+    "Challenger": 29212,
+    "Main tour": 3521,
+    "Masters": 2063,
+    "Grand Chelem": 1586,
+    "": 463,
+    "Coupe Davis / BJK Cup": 195
+   }
+  }
+ },
+ "source": "https://www.valuebetennis.com/donnees.htm",
+ "license": "CC BY 4.0 (attribute Valuebetennis)",
+ "fetched_at": "2026-12-17T12:37:44+00:00"
+}

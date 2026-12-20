@@ -174,7 +174,7 @@ def main():
     b["soon"] = ~(b.hours_to_expected_end > SOON_H)
     b["pair_a"] = b.a1 + " / " + b.a2
     b["pair_b"] = b.b1 + " / " + b.b2
-    b["namesakes"] = (b[[c + "_nc" for c in ("a1", "a2", "b1", "b2")]] > 1).sum(1)
+    b["namesakes"] = (b[[c + "_nc" for c in ("a1", "a2", "b1", "b2")]] > 1).sum(axis=1)
     b["best_edge"] = b[["take_edge_a", "take_edge_b"]].max(axis=1)
     b = b.sort_values(["soon", "best_edge"], ascending=[True, False]).reset_index(drop=True)
     keep = ["event", "series", "level", "tour", "pair_a", "pair_b", "p_a", "p_a_lo", "p_a_hi", "var", "bid_a", "ask_a", "bid_b", "ask_b", "take_edge_a", "take_edge_b",

@@ -621,3 +621,66 @@ disagreements made +22% as maker and +16% as taker after fees over July–Decemb
 It works because pairings are ad hoc, the market is tiny, and the players' singles level is
 known precisely from elsewhere. It is worth paper-trading now and, given the stake sizes
 involved, cheap to try with real money after that.
+
+---
+
+# Part 3. The paper-trading board (19–20 December 2026)
+
+Patrick asked for the doubles model to be set up as a daily paper-trading board, run by hand.
+
+**D-19. Where it lives and how it starts.** In this repository, as the GitHub Action `doubles-board`
+(`.github/workflows/board.yml`): Actions → doubles-board → Run workflow, or a push that changes
+`jobs/board.trigger`. No schedule, no keys, and no code path that places an order. It is
+self-contained: the Kalshi and Valuebetennis fetchers are ported from tennisModel
+(`live/sources.py`), so it does not need that repository.
+
+**S-07. Live sources.** Kalshi's public API (`/markets` and `/historical/markets` for
+KXITFDOUBLES, KXITFWDOUBLES, KXATPCHALLENGERDOUBLES; `/markets/trades` for grading) and
+Valuebetennis' yearly files for this year and last. The settled doubles markets as of 17 December
+are also committed (`data/raw/kalshi_doubles/markets_hist.csv.gz`, 22,156 rows) as a fallback if
+Kalshi's historical tier is unavailable.
+
+**D-20. Model state on a run.** Singles: the production singles model fitted on every match in
+the refreshed Valuebetennis files. The refresh goes to a scratch copy; the committed files stay
+as the backtest used them. Doubles: every match Kalshi has settled up to the moment of the run
+is history, which is fresher than the backtest's day-level state. Parameters are the
+backtest's (P-02, P-03). Tour doubles is not on the board (no edge found, L-09).
+
+**D-21. Paper rules.** Per $1 contract, one taker and one maker order per match and side.
+Taker: at the best ask (on the pair's own market or as a No on the other pair's), when model
+probability − ask − fee ≥ 6 cents. Maker: a resting bid at model probability − 6 cents, logged
+the first time the match is seen, filled only if a later taker sold that side at or below the
+bid (or bought the other side at or above 1 − bid), and settled at the bid. That is stricter
+than the backtest, which gave the maker the price actually printed. As in the backtest (A-10), an
+order counts only if logged at least 2.5 hours before the market closed; this is applied when
+the order is graded, since the close is only known afterwards.
+
+**A-11.** The board lists matches that Kalshi's `expected_expiration_time` puts within six hours
+separately as "may have started". That field is not a start time (A-10); it is used only to sort
+the display, never to grade.
+
+**D-22. What to watch.** `paper/summary.md` reports returns by month and kind, and the
+information share of the model against the mid price at first sighting once 30 matches are
+graded. The backtest figure is +0.49 ± 0.04. Part 1 showed what the end of an edge looks like:
+that number going to zero.
+
+**Verification.**
+* The refactor that lets the board and the backtest share one event builder reproduces
+  `dbl_events.parquet` exactly (11,078 rows, identical).
+* `tests/offline_board.py` runs the whole board twice without the network, replaying 15 and 17
+  December from the files on disk: 192 paper orders logged in the first run; in the second, 173
+  graded (165 maker orders of which 47 filled, +$4.38 on $24.62 staked; 8 taker orders against
+  invented ±3-cent quotes, −$1.22), 17 void, 2 discarded as too close to the match, 125 new.
+  No order is logged twice.
+* First live run, 20 December 2026 04:31 UTC, from a push to the trigger file: finished in about
+  a minute; singles results refreshed to 19 December (87,492 matches in 2026); 9,543 settled
+  doubles matches as history; one active doubles match; two paper maker orders logged.
+
+**B-07.** The dry run caught the paper files reading their still-empty text columns back as
+numbers, which broke grading on the second run. Columns now have fixed types.
+
+**L-16.** The ITF calendar is nearly empty until early January (one active match at the first
+run), so the paper record will build slowly at first.
+**L-17.** Paper orders are per contract; size, queue position and partial fills are not modelled.
+**L-18.** A run sees the book once. A resting order is logged at the first sighting and not
+re-priced if the model or the market moves.

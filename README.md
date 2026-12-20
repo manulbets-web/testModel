@@ -32,6 +32,17 @@ skill (from the part 1 model) and is updated by doubles results.
 
 Numbers: [reports/DOUBLES.md](reports/DOUBLES.md). Log: [docs/LOG.md](docs/LOG.md) part 2.
 
+### The daily board (paper only)
+
+**Actions → doubles-board → Run workflow.** A run takes a few minutes, needs no keys, has no
+schedule and never places an order. It refreshes the singles results, pulls Kalshi's ITF and
+Challenger doubles markets, prices every active match and writes:
+
+* [board/latest.md](board/latest.md): model probability with its band, Kalshi's bid and ask, the most to bid as a resting order, and where to take
+* [paper/summary.md](paper/summary.md): the paper record, graded as matches settle, with the information share to watch
+
+How to read it and the paper rules: [board/README.md](board/README.md).
+
 ```
 python scripts/doubles_link.py        # Kalshi doubles events, player identities, pre-match trades (needs the tennisModel clone)
 python scripts/singles_theta.py       # daily singles skill of every doubles player

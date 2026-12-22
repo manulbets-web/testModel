@@ -684,3 +684,21 @@ run), so the paper record will build slowly at first.
 **L-17.** Paper orders are per contract; size, queue position and partial fills are not modelled.
 **L-18.** A run sees the book once. A resting order is logged at the first sighting and not
 re-priced if the model or the market moves.
+
+## 2026-12-21: doubles-experience term, logged as a forward test (branch `experience-term`, not merged)
+
+Source: funModel, `team_familiarity/` (pre-registered test of "pairs who have played together are underpriced", then follow-up).
+On ITF doubles the result leans, beyond both the Kalshi price and this model, toward the pair whose players have entered
+doubles in more weeks: +0.238 ± 0.044 log-odds per unit against the model (6,642 matches, Aug–Dec 2026).
+
+**What changed.** `live/board.py` computes `exp_gap` = log(1 + weeks of doubles played by pair A's two players) −
+the same for pair B (weeks that ended at least 7 days before the match was listed), and
+`p_a_exp` = sigmoid(logit(p_a) + 0.242 · exp_gap). The coefficient was fitted on Aug–Sep 2026 and is frozen.
+Both are written to the board, the board CSV and `paper/sightings.csv`; `paper/summary.md` reports log loss with and
+without the term once 30 matches are graded.
+
+**What did not change.** Paper orders, edges and resting prices still use `p_a`. The paper record's rules are untouched.
+
+**Assumptions.** Experience is counted from Kalshi's doubles markets only (history from July 2026). The backtest gain
+(Oct–Dec, 6-cent edge: resting +14.6% → +17.7%, taking +17.0% → +19.3%) is inside the noise and those months were seen
+when the feature was chosen, so the forward log-loss comparison is the test.

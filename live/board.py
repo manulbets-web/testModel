@@ -43,12 +43,14 @@ DOUBLES_CFG = dict(beta=0.45, tau=0.6, tau_u=2.0)
 BOARD_SERIES = ["KXITFDOUBLES", "KXITFWDOUBLES", "KXATPCHALLENGERDOUBLES"]
 EDGE = 0.06          # minimum model edge, in dollars per $1 contract
 PRE_H = 2.5          # an order must be logged this long before the market closes to count
+EXP_COEF = 0.242     # log-odds per unit of the doubles-experience gap; fitted on Aug-Sep 2026 and frozen (funModel, team_familiarity)
+EXP_LAG_D = 7        # experience counts weeks of doubles that ended at least this many days before the match was listed
 SOON_H = 6.0         # a match Kalshi expects to be over within this many hours is listed apart ("may have started")
 BOARD, PAPER = ROOT / "board", ROOT / "paper"
 ORDER_COLS = ["order_id", "logged_utc", "event", "side", "pair", "opponent", "level", "kind", "price", "fee", "model_p", "edge", "var",
               "best_bid", "best_ask", "ask_size", "expected_end_utc", "n_known", "min_prior_matches", "ticker_side", "ticker_other",
               "status", "closed_utc", "won", "filled", "pnl_per_contract"]
-SIGHT_COLS = ["event", "first_seen_utc", "level", "pair_a", "pair_b", "mid_a", "model_p_a", "var", "status", "closed_utc", "a_won"]
+SIGHT_COLS = ["event", "first_seen_utc", "level", "pair_a", "pair_b", "mid_a", "model_p_a", "var", "status", "closed_utc", "a_won", "model_p_a_exp", "exp_gap"]
 
 
 def taker_fee(p):
@@ -68,6 +70,25 @@ def singles_skills(mt: pd.DataFrame, t_star: int) -> pd.DataFrame:
         e.fit(len(m), int(m.day.max()), iters=8)
         out.append(pd.DataFrame({"id": e.ids, "tour": tour, "day": t_star, "theta": e.theta[: e.P]}))
     return pd.concat(out, ignore_index=True)
+
+
+def experience_gap(ev: pd.DataFrame, target: pd.DataFrame, now: pd.Timestamp) -> np.ndarray:
+    """log(1 + weeks of doubles played by pair A's players) - the same for pair B, per row of target.
+
+    A week counts for a player if he or she had a doubles match on Kalshi that closed in it, and the week is
+    earlier than the one EXP_LAG_D days before this match was listed.  Entering counts, winning does not.
+    Forward test of funModel's team_familiarity finding; it does not change any paper order."""
+    wk = lambda t: pd.to_datetime(t).values.astype("datetime64[D]").astype(int) // 7       # noqa: E731
+    played = ev[ev.closed.notna() & (ev.closed <= now)]
+    weeks = {}
+    for c in ("a1_key", "a2_key", "b1_key", "b2_key"):
+        for k, w in zip(played[c].values, wk(played.closed)):
+            weeks.setdefault(k, set()).add(int(w))
+    weeks = {k: np.array(sorted(v)) for k, v in weeks.items()}
+    cut = wk(target.opened - pd.Timedelta(days=EXP_LAG_D))
+    n = lambda k, w: int(np.searchsorted(weeks[k], w, side="left")) if k in weeks else 0   # noqa: E731
+    return np.array([np.log1p(n(a1, w) + n(a2, w)) - np.log1p(n(b1, w) + n(b2, w))
+                     for a1, a2, b1, b2, w in zip(target.a1_key, target.a2_key, target.b1_key, target.b2_key, cut)])
 
 
 def num(s):
@@ -151,6 +172,8 @@ def main():
     pr["p_a_lo"] = M.sigmoid((pr.d_hat - np.sqrt(pr["var"])) / np.sqrt(1 + np.pi * pr["var"] / 8))
     pr["p_a_hi"] = M.sigmoid((pr.d_hat + np.sqrt(pr["var"])) / np.sqrt(1 + np.pi * pr["var"] / 8))
     b = openev.merge(pr, on="event")
+    b["exp_gap"] = experience_gap(ev, b, now)
+    b["p_a_exp"] = M.sigmoid(M.logit(b.p_a.clip(1e-4, 1 - 1e-4)) + EXP_COEF * b.exp_gap)
     q = mk.set_index("ticker")
     for side, tk in (("a", "tk_a"), ("b", "tk_b")):
         other = "tk_b" if side == "a" else "tk_a"
@@ -177,7 +200,7 @@ def main():
     b["namesakes"] = (b[[c + "_nc" for c in ("a1", "a2", "b1", "b2")]] > 1).sum(axis=1)
     b["best_edge"] = b[["take_edge_a", "take_edge_b"]].max(axis=1)
     b = b.sort_values(["soon", "best_edge"], ascending=[True, False]).reset_index(drop=True)
-    keep = ["event", "series", "level", "tour", "pair_a", "pair_b", "p_a", "p_a_lo", "p_a_hi", "var", "bid_a", "ask_a", "bid_b", "ask_b", "take_edge_a", "take_edge_b",
+    keep = ["event", "series", "level", "tour", "pair_a", "pair_b", "p_a", "p_a_lo", "p_a_hi", "p_a_exp", "exp_gap", "var", "bid_a", "ask_a", "bid_b", "ask_b", "take_edge_a", "take_edge_b",
             "rest_a", "rest_b", "ask_size_a", "ask_size_b", "n_known", "min_prior_matches", "namesakes", "expected_end", "hours_to_expected_end", "soon", "opened", "tk_a", "tk_b", "vol"]
     b[keep].to_csv(BOARD / "latest.csv", index=False)
     (BOARD / "history").mkdir(exist_ok=True)
@@ -193,7 +216,8 @@ def main():
         mid = np.nanmean([r.bid_a, r.ask_a]) if np.isfinite(r.bid_a) and np.isfinite(r.ask_a) else np.nan
         if r.event not in seen and np.isfinite(mid):
             new_s.append({"event": r.event, "first_seen_utc": stamp, "level": r.level, "pair_a": r.pair_a, "pair_b": r.pair_b, "mid_a": round(mid, 4),
-                          "model_p_a": round(r.p_a, 4), "var": round(r.var, 4), "status": "open"})
+                          "model_p_a": round(r.p_a, 4), "var": round(r.var, 4), "status": "open",
+                          "model_p_a_exp": round(r.p_a_exp, 4), "exp_gap": round(r.exp_gap, 4)})
         for side in ("a", "b"):
             p = r.p_a if side == "a" else 1 - r.p_a
             ask, bid = getattr(r, f"ask_{side}"), getattr(r, f"bid_{side}")
@@ -296,6 +320,15 @@ def main():
                   f"Log loss on those matches: model {M.logloss(sg.a_won.astype(float), sg.model_p_a.astype(float)).mean():.4f}, Kalshi mid {M.logloss(sg.a_won.astype(float), sg.mid_a.astype(float).clip(.01, .99)).mean():.4f}.", ""]
     else:
         lines += [f"Information share: {len(sg)} graded matches so far; reported from 30.", ""]
+    sx = sg[sg.model_p_a_exp.notna()]
+    if len(sx) >= 30:
+        y = sx.a_won.astype(float)
+        la, lb = M.logloss(y, sx.model_p_a.astype(float)), M.logloss(y, sx.model_p_a_exp.astype(float))
+        d = np.asarray(lb - la, dtype=float)
+        lines += [f"Forward test of the doubles-experience term ({len(sx)} graded matches, coefficient frozen at {EXP_COEF}): log loss with the term {lb.mean():.4f}, "
+                  f"without {la.mean():.4f}; difference {d.mean():+.4f} ± {d.std(ddof=1) / np.sqrt(len(d)):.4f} (negative favours the term). It does not affect the paper orders.", ""]
+    else:
+        lines += [f"Forward test of the doubles-experience term: {len(sx)} graded matches so far; reported from 30.", ""]
     (PAPER / "summary.md").write_text("\n".join(lines) + "\n")
 
     # ---- 4. the board
@@ -317,17 +350,17 @@ def main():
             flags.append("a player with no doubles on record")
         if r.namesakes:
             flags.append(f"{r.namesakes} name(s) with namesakes")
-        return (f"| {r.pair_a} v {r.pair_b} | {r.level} {'M' if r.tour == 'atp' else 'W'} | {100 * r.p_a:.0f}% ({100 * r.p_a_lo:.0f}–{100 * r.p_a_hi:.0f}) | "
+        return (f"| {r.pair_a} v {r.pair_b} | {r.level} {'M' if r.tour == 'atp' else 'W'} | {100 * r.p_a:.0f}% ({100 * r.p_a_lo:.0f}–{100 * r.p_a_hi:.0f}) | {100 * r.p_a_exp:.0f}% | "
                 f"{cents(r.bid_a)} / {cents(r.ask_a)} | {cents(r.bid_b)} / {cents(r.ask_b)} | {cents(r.rest_a)} / {cents(r.rest_b)} | {'; '.join(acts) or '–'} | "
                 f"{'' if not np.isfinite(r.hours_to_expected_end) else f'{r.hours_to_expected_end:.0f} h'} | {'; '.join(flags)} |")
 
-    head = ["| Match (pair A v pair B) | Level | Model: A wins (band) | A: bid / ask | B: bid / ask | Rest a bid at A / B | Take now | Kalshi expects it over in | Notes |", "|---|---|---:|---:|---:|---:|---|---:|---|"]
+    head = ["| Match (pair A v pair B) | Level | Model: A wins (band) | With doubles experience | A: bid / ask | B: bid / ask | Rest a bid at A / B | Take now | Kalshi expects it over in | Notes |", "|---|---|---:|---:|---:|---:|---:|---|---:|---|"]
     pre, soon = b[~b.soon], b[b.soon]
     md = ["# Doubles board", "", f"Run {et} ({stamp}). Paper only: nothing here places an order.", ""]
     md += ["* " + n for n in notes]
     md += [f"* Latest singles match in the results file: {last_single:%Y-%m-%d}. New paper orders this run: {len(new_o)}; graded this run: {graded_now}. Paper record: [paper/summary.md](../paper/summary.md).", "",
            "Prices are cents per $1 contract. \"Rest a bid\" is the model's probability minus 6 cents: the most to bid for that pair as a resting order. "
-           "\"Take now\" appears when the best ask plus Kalshi's taker fee is at least 6 cents under the model. The band is the model's probability one standard deviation either way.", "",
+           "\"Take now\" appears when the best ask plus Kalshi's taker fee is at least 6 cents under the model. The band is the model's probability one standard deviation either way. \"With doubles experience\" shifts the model toward the pair whose players have entered doubles in more weeks; it is logged as a forward test and drives no order.", "",
            f"## Pre-match ({len(pre)})", ""] + (head + [row(r) for r in pre.itertuples()] if len(pre) else ["None."])
     md += ["", f"## May have started ({len(soon)})", "", f"Kalshi expects these to be over within {SOON_H:.0f} hours, or gives no time. Kalshi publishes no start time for doubles, so treat these prices as possibly in play.", ""]
     md += (head + [row(r) for r in soon.itertuples()] if len(soon) else ["None."])
